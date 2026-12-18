@@ -1,0 +1,22 @@
+# Large local model artifacts — keep on disk, do not publish to GitHub Pages
+models/*.pkl
+models/**/*.pkl
+
+# Enriched pitch caches (rebuilt by build_percentiles after apply_models)
+*_enriched.parquet
+data/*_enriched.parquet
+data/Master2026.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scratch / inspection helpers
+_inspect_*.py
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

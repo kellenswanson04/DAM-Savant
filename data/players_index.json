@@ -1,0 +1,3418 @@
+[
+  {
+    "id": "821937",
+    "name": "Example RHH1",
+    "team": "TEST_DAT",
+    "type": "hitter",
+    "qualified": true,
+    "pa": 228
+  },
+  {
+    "id": "805212",
+    "name": "Example Catcher",
+    "team": "TEST_DAT",
+    "type": "hitter",
+    "qualified": true,
+    "pa": 220
+  },
+  {
+    "id": "829592",
+    "name": "Example RHH2",
+    "team": "TEST_DAT",
+    "type": "hitter",
+    "qualified": true,
+    "pa": 207
+  },
+  {
+    "id": "838040",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "805974",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "804881",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "830243",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "814832",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "701729",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 0
+  },
+  {
+    "id": "834679",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "823311",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "806323",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "830238",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "823302",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "838210",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "703679",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000116546",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000243142",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "825097",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "10116414",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "803364",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "838145",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "835275",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "838152",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "823316",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "826999",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000201235",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "800609",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000138472",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "1000324940",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "10075242",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "830736",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "807311",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "822681",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "702272",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "814474",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000221262",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "701362",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "830744",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000135611",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "801429",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000479435",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "813488",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000221269",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "812192",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "815660",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "1000242524",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "812185",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "830122",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000077164",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "804554",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "830120",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "1000111024",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "825759",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000059980",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "1000213897",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "832120",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "1000151969",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "822686",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "10183259",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "806567",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "824273",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000223065",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "832119",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "835064",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "811566",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "822451",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "805148",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "811582",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "822355",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "839123",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "822312",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "834677",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "822314",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "815707",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "821439",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "807315",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000310793",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "822034",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "10291002",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "695601",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "702717",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "702798",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000196683",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "10006488",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "803528",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "10119687",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "834630",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "839119",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000220630",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "10069733",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "800729",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "830959",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000306973",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "10108574",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000306974",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "10280974",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000242397",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "835211",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "839120",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "839122",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "816151",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "1000434428",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "10308013",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000393182",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000213090",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "703672",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "808757",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000271443",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "823772",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "809935",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 7
+  },
+  {
+    "id": "1000416506",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "694758",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000218660",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 6
+  },
+  {
+    "id": "1000077059",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000297053",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 5
+  },
+  {
+    "id": "1000222807",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "814726",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "822555",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000091308",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "800667",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "822682",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000436607",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000047663",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000138356",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "822680",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000192771",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "823300",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "828245",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "701176",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "830089",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "827522",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "806177",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "830090",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "1000364956",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "806165",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "837895",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "703605",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "10112085",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "804009",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "814560",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "822755",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "823023",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000464025",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "702533",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "815606",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "801489",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "10122442",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "828582",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "827364",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000112096",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "831097",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "830168",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000437465",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "702554",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "821382",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "803578",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "805263",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "823796",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "831697",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "831690",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "839121",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "838287",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000256661",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000258852",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "10156960",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 4
+  },
+  {
+    "id": "1000133987",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "832123",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "823409",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "1000361268",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "829645",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "814152",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "823958",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 3
+  },
+  {
+    "id": "698840",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 0
+  },
+  {
+    "id": "800628",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "827685",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "832195",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "806138",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "828176",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "837573",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "823194",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "804611",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "702276",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "702691",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000236672",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "832104",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "808875",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000115951",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "832112",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "825549",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000267882",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "831098",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "834586",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "807721",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "826307",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "702626",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "829653",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "822393",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "822347",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "815271",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "824653",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "10119814",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "805192",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000072115",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000134863",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "834982",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000278574",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "833551",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "10958464",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "833561",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "833545",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "833546",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "10014675",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "692160",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "833548",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000264576",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000222806",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "807278",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "809865",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "815984",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000110953",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "824233",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000122025",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000365282",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "1000314368",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 2
+  },
+  {
+    "id": "807068",
+    "name": "Unknown Pitcher",
+    "team": "UNK_NOW",
+    "type": "hitter",
+    "qualified": false,
+    "pa": 1
+  },
+  {
+    "id": "1000133213",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "806019",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 7
+  },
+  {
+    "id": "822016",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "703668",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "701526",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000111644",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "822766",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "815344",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "836135",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000209320",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "695487",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "838647",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "815790",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "800603",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000174727",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "831213",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "824678",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000222328",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "838643",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "823328",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "816053",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "10316409",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "831103",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000093913",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000127543",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "807020",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000210586",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "10267521",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000119410",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "824449",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "832673",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "836182",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000127343",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000096879",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000269613",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "813740",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "822563",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "10038134",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "839135",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000254994",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "823040",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000439869",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "823320",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "695535",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000239625",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000419174",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "833560",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "695536",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "815633",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "822348",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "823324",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000193486",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "833539",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "835223",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "832483",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000115024",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "805178",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "837512",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "834626",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "823322",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "702659",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000050341",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000327999",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "804644",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "10179783",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "825782",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "800720",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 0
+  },
+  {
+    "id": "838229",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000118986",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "813667",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "830176",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000200297",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000147545",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "813751",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 11
+  },
+  {
+    "id": "1000114518",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "830140",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000144818",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 9
+  },
+  {
+    "id": "1000155015",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "813670",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "815109",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000134911",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "829652",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "822622",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 8
+  },
+  {
+    "id": "1000236796",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "809960",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "814145",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 9
+  },
+  {
+    "id": "821975",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000249040",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000390608",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "10059221",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "815414",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "814107",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "811679",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000153995",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "814192",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "822625",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "812133",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "816341",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "814108",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "827397",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000342934",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 10
+  },
+  {
+    "id": "10111451",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 7
+  },
+  {
+    "id": "1000390604",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "835419",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000190953",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000132049",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "10061066",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 8
+  },
+  {
+    "id": "832641",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000213738",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "702595",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000164796",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 9
+  },
+  {
+    "id": "838264",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "10112085",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "837572",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000242521",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "826543",
+    "name": "Example LHP",
+    "team": "TEST_DAT",
+    "type": "pitcher",
+    "qualified": true,
+    "bf": 293
+  },
+  {
+    "id": "807310",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000074409",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "10064920",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000258838",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000342234",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "701832",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "832485",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000121367",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000108734",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000211107",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "838291",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "10911131",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 8
+  },
+  {
+    "id": "821976",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000192236",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "813724",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "815657",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000367179",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000337478",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "814698",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "809979",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "822723",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000250439",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "800626",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 11
+  },
+  {
+    "id": "1000402553",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "830143",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 9
+  },
+  {
+    "id": "822728",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "809660",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "805302",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "822325",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000306153",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "10112940",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000237176",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "832124",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "828248",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "1000182630",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 7
+  },
+  {
+    "id": "822029",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000110968",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "1000301382",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000221208",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000218556",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "823327",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "835277",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "831095",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "830370",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "814092",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "1000279303",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "814740",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000111332",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "10941924",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "822866",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "814771",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "823325",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "838209",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "701371",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 7
+  },
+  {
+    "id": "813746",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 5
+  },
+  {
+    "id": "10090748",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000137447",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000083207",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "809611",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "823030",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "831102",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "1000165305",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "825916",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000339709",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "833559",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "822309",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "1000390605",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "838225",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "835280",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "824687",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "702493",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "10264846",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "823504",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "1000423137",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "701740",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 8
+  },
+  {
+    "id": "1000301399",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 2
+  },
+  {
+    "id": "831214",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "827365",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "838213",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 4
+  },
+  {
+    "id": "801390",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 0
+  },
+  {
+    "id": "820840",
+    "name": "Example RHH",
+    "team": "TEST_DAT",
+    "type": "pitcher",
+    "qualified": true,
+    "bf": 243
+  },
+  {
+    "id": "823145",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 1
+  },
+  {
+    "id": "10956874",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 6
+  },
+  {
+    "id": "823947",
+    "name": "Unknown Hitter",
+    "team": "UNK_NOW",
+    "type": "pitcher",
+    "qualified": false,
+    "bf": 3
+  },
+  {
+    "id": "822702",
+    "name": "Example Relief",
+    "team": "TEST_DAT",
+    "type": "pitcher",
+    "qualified": true,
+    "bf": 141
+  }
+]

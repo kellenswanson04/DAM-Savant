@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DAM-Savant · Player Percentiles</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --bg-elev: #171d25;
+      --panel: #1c2430;
+      --text: #e8eef5;
+      --muted: #8b9aab;
+      --line: #2a3544;
+      --track: #3a4656;
+      --blue: #3d6cf0;
+      --red: #e03c3c;
+      --mid: #d7dde5;
+      --accent: #c8a45a;
+      --radius: 10px;
+      --font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --mono: "Cascadia Mono", "Consolas", monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #1a2740 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #2a1c1c 0%, transparent 50%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+    }
+
+    header.app-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 1.05rem;
+    }
+    .brand span { color: var(--accent); }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .toggle {
+      display: inline-flex;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 0.45rem 0.9rem;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.9rem;
+    }
+    .toggle button.active {
+      background: #243044;
+      color: var(--text);
+    }
+
+    .search {
+      position: relative;
+      min-width: min(260px, 100%);
+    }
+    .search input {
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 0.5rem 0.75rem;
+      font: inherit;
+    }
+    .search input::placeholder { color: var(--muted); }
+    .search-results {
+      position: absolute;
+      z-index: 20;
+      left: 0; right: 0;
+      top: calc(100% + 4px);
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      max-height: 240px;
+      overflow: auto;
+      display: none;
+    }
+    .search-results.open { display: block; }
+    .search-results button {
+      display: block;
+      width: 100%;
+      text-align: left;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 0.55rem 0.75rem;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.9rem;
+    }
+    .search-results button:hover { background: #243044; }
+    .search-results .meta { color: var(--muted); font-size: 0.8rem; }
+
+    .error {
+      background: #3a1f24;
+      border: 1px solid #7a3038;
+      color: #ffd0d4;
+      padding: 0.9rem 1rem;
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+      line-height: 1.45;
+    }
+    .error code {
+      font-family: var(--mono);
+      font-size: 0.85em;
+      background: rgba(0,0,0,0.25);
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+
+    .player-header {
+      background: linear-gradient(135deg, #1e2838, #18202c);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .player-header h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.4rem, 3vw, 1.85rem);
+      font-weight: 700;
+    }
+    .player-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      align-items: center;
+    }
+    .player-meta strong { color: var(--text); font-weight: 600; }
+    .qual-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+    }
+    .qual-badge.ok {
+      color: #b8e0c2;
+      background: rgba(46, 120, 70, 0.25);
+      border-color: #3d6b4a;
+    }
+    .qual-badge.no {
+      color: #d5dbe3;
+      background: rgba(107, 117, 131, 0.35);
+      border-color: #5a6573;
+    }
+    .subtitle.warn { color: #c9b48a; }
+
+    section.panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1rem 1rem 0.5rem;
+      margin-bottom: 1rem;
+    }
+    section.panel h2 {
+      margin: 0 0 0.15rem;
+      font-size: 1.15rem;
+    }
+    section.panel .subtitle {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .group-title {
+      margin: 0.85rem 0 0.45rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.3rem;
+    }
+
+    .metric-row {
+      display: grid;
+      grid-template-columns: minmax(90px, 140px) 1fr minmax(56px, 72px);
+      gap: 0.55rem;
+      align-items: center;
+      padding: 0.42rem 0;
+    }
+    .metric-label {
+      font-size: 0.9rem;
+      color: #c5d0dc;
+    }
+    .bar-wrap {
+      position: relative;
+      height: 10px;
+      background: var(--track);
+      border-radius: 999px;
+    }
+    .bar-fill {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.45s ease, background-color 0.45s ease;
+    }
+    .bubble {
+      position: absolute;
+      top: 50%;
+      width: 28px;
+      height: 28px;
+      margin-left: -14px;
+      margin-top: -14px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #111;
+      border: 2px solid rgba(255,255,255,0.85);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+      transition: left 0.45s ease, background-color 0.45s ease;
+      left: 0%;
+    }
+    .bubble.na {
+      background: #6b7583 !important;
+      color: #e8eef5;
+      font-size: 0.58rem;
+      opacity: 0.75;
+    }
+    .metric-value {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .placeholder {
+      opacity: 0.7;
+    }
+    .placeholder .ph-body {
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      min-height: 88px;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+      background: rgba(0,0,0,0.15);
+    }
+
+    @media (max-width: 640px) {
+      .metric-row {
+        grid-template-columns: 1fr auto;
+        gap: 0.25rem 0.5rem;
+        padding: 0.65rem 0;
+      }
+      .metric-label { grid-column: 1; }
+      .metric-value { grid-column: 2; }
+      .bar-wrap {
+        grid-column: 1 / -1;
+        height: 12px;
+        margin: 0.35rem 0 0.55rem;
+      }
+      .bubble { width: 30px; height: 30px; margin-left: -15px; margin-top: -15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="app-bar">
+      <div class="brand">DAM-<span>Savant</span></div>
+      <div class="controls">
+        <div class="toggle" role="tablist" aria-label="Player type">
+          <button type="button" id="tab-hitter" class="active" data-type="hitter">Hitter</button>
+          <button type="button" id="tab-pitcher" data-type="pitcher">Pitcher</button>
+        </div>
+        <div class="search">
+          <input id="search" type="search" placeholder="Search name or team…" autocomplete="off" />
+          <div id="search-results" class="search-results"></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="error" class="error" hidden></div>
+
+    <div id="player-header" class="player-header" hidden>
+      <h1 id="player-name">—</h1>
+      <div class="player-meta" id="player-meta"></div>
+    </div>
+
+    <!-- FOCUS: Percentile Rankings -->
+    <section class="panel" id="percentiles-panel" hidden>
+      <h2>Percentile Rankings</h2>
+      <p class="subtitle" id="percentiles-subtitle">2026 season · among qualified players</p>
+      <div id="percentiles"></div>
+    </section>
+
+    <!-- Future modules (placeholders) -->
+    <section class="panel placeholder" aria-label="Spray chart placeholder">
+      <h2>Spray Chart</h2>
+      <p class="subtitle">Coming soon</p>
+      <div class="ph-body">Spray chart module placeholder</div>
+    </section>
+    <section class="panel placeholder" aria-label="Pitch arsenal placeholder">
+      <h2>Pitch Arsenal</h2>
+      <p class="subtitle">Coming soon</p>
+      <div class="ph-body">Pitch arsenal module placeholder</div>
+    </section>
+    <section class="panel placeholder" aria-label="Game logs placeholder">
+      <h2>Game Logs</h2>
+      <p class="subtitle">Coming soon</p>
+      <div class="ph-body">Game logs module placeholder</div>
+    </section>
+  </div>
+
+  <script>
+    /**
+     * DAM-Savant player page — percentile rankings focus.
+     * Extension points:
+     *   - loadData()            fetch JSON payloads
+     *   - selectPlayer()        switch active player
+     *   - renderPlayerHeader()  header block
+     *   - renderPercentiles()   Savant-style bars
+     *   - percentileColor()     shared blue→gray→red scale
+     */
+
+    const state = {
+      index: [],
+      hitters: {},
+      pitchers: {},
+      type: "hitter",
+      playerId: null,
+    };
+
+    /** Savant-like scale: blue (low) → light gray/white (50) → red (high). */
+    function percentileColor(p) {
+      if (p == null || Number.isNaN(p)) return "#6b7583";
+      const t = Math.max(0, Math.min(100, Number(p))) / 100;
+      // piecewise lerp: 0→0.5 blue→white, 0.5→1 white→red
+      let r, g, b;
+      if (t <= 0.5) {
+        const u = t / 0.5;
+        r = Math.round(61 + (215 - 61) * u);
+        g = Math.round(108 + (221 - 108) * u);
+        b = Math.round(240 + (229 - 240) * u);
+      } else {
+        const u = (t - 0.5) / 0.5;
+        r = Math.round(215 + (224 - 215) * u);
+        g = Math.round(221 + (60 - 221) * u);
+        b = Math.round(229 + (60 - 229) * u);
+      }
+      return `rgb(${r}, ${g}, ${b})`;
+    }
+
+    function showError(html) {
+      const el = document.getElementById("error");
+      el.hidden = false;
+      el.innerHTML = html;
+    }
+
+    async function fetchJson(path) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`${path} → HTTP ${res.status}`);
+      return res.json();
+    }
+
+    async function loadData() {
+      try {
+        const [index, hitters, pitchers] = await Promise.all([
+          fetchJson("data/players_index.json"),
+          fetchJson("data/hitters_percentiles.json"),
+          fetchJson("data/pitchers_percentiles.json"),
+        ]);
+        state.index = index;
+        state.hitters = Object.fromEntries(hitters.map((p) => [String(p.id), p]));
+        state.pitchers = Object.fromEntries(pitchers.map((p) => [String(p.id), p]));
+        return true;
+      } catch (err) {
+        const isFile = location.protocol === "file:";
+        showError(
+          `<strong>Could not load player data.</strong><br/>` +
+          (isFile
+            ? `You opened this page via <code>file://</code>. Browsers block local JSON fetches. ` +
+              `From the project folder run <code>python -m http.server 8000</code> then open ` +
+              `<code>http://localhost:8000</code>.`
+            : `Missing or unreadable JSON under <code>data/</code>. Run ` +
+              `<code>python build_percentiles.py --test</code> first.`) +
+          `<br/><span class="meta">${String(err.message || err)}</span>`
+        );
+        return false;
+      }
+    }
+
+    function currentPool() {
+      return state.type === "hitter" ? state.hitters : state.pitchers;
+    }
+
+    function defaultTestDatPlayer(type) {
+      const pool = Object.values(type === "hitter" ? state.hitters : state.pitchers);
+      const test = pool.filter((p) => String(p.team).toUpperCase() === "TEST_DAT");
+      const ranked = (test.length ? test : pool).slice().sort((a, b) => {
+        const ka = type === "hitter" ? (a.pa || 0) : (a.bf || 0);
+        const kb = type === "hitter" ? (b.pa || 0) : (b.bf || 0);
+        return kb - ka;
+      });
+      return ranked[0] || null;
+    }
+
+    function selectPlayer(id, type) {
+      if (type) state.type = type;
+      state.playerId = String(id);
+      document.querySelectorAll(".toggle button").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.type === state.type);
+      });
+      const player = currentPool()[state.playerId];
+      if (!player) {
+        showError(`Player ${state.playerId} not found in ${state.type} data.`);
+        return;
+      }
+      document.getElementById("error").hidden = true;
+      renderPlayerHeader(player);
+      renderPercentiles(player);
+    }
+
+    function isQualified(player) {
+      if (typeof player.qualified === "boolean") return player.qualified;
+      // Fallback if older JSON lacks the flag
+      const n = state.type === "pitcher" ? player.bf : player.pa;
+      return Number(n) >= 50;
+    }
+
+    function renderPlayerHeader(player) {
+      const box = document.getElementById("player-header");
+      box.hidden = false;
+      document.getElementById("player-name").textContent = player.name || "Unknown";
+      const countLabel = player.type === "pitcher" || state.type === "pitcher" ? "BF" : "PA";
+      const countVal = player.bf != null ? player.bf : player.pa;
+      const qual = isQualified(player);
+      const badge = qual
+        ? `<span class="qual-badge ok">Qualified</span>`
+        : `<span class="qual-badge no">Not qualified</span>`;
+      document.getElementById("player-meta").innerHTML = [
+        badge,
+        meta("Team", player.team),
+        meta("Bats/Throws", player.handedness || "—"),
+        meta("Pos", player.position || "—"),
+        meta(countLabel, countVal != null ? countVal : "—"),
+      ].join("");
+    }
+
+    function meta(label, value) {
+      return `<span>${label}: <strong>${escapeHtml(String(value))}</strong></span>`;
+    }
+
+    function escapeHtml(s) {
+      return s.replace(/[&<>"']/g, (c) => (
+        { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+      ));
+    }
+
+    function renderPercentiles(player) {
+      const panel = document.getElementById("percentiles-panel");
+      const root = document.getElementById("percentiles");
+      const sub = document.getElementById("percentiles-subtitle");
+      panel.hidden = false;
+      root.innerHTML = "";
+
+      const qual = isQualified(player);
+      if (qual) {
+        sub.className = "subtitle";
+        sub.textContent = "2026 season · percentiles among qualified players";
+      } else {
+        sub.className = "subtitle warn";
+        sub.textContent =
+          "2026 season · not qualified (below min PA/BF) — raw values shown, percentiles N/A";
+      }
+
+      const metrics = player.metrics || [];
+      if (!metrics.length) {
+        root.innerHTML = `<p class="subtitle">No metrics available for this player.</p>`;
+        return;
+      }
+
+      const groups = [];
+      const seen = new Set();
+      for (const m of metrics) {
+        if (!seen.has(m.group)) {
+          seen.add(m.group);
+          groups.push(m.group);
+        }
+      }
+
+      for (const group of groups) {
+        const title = document.createElement("div");
+        title.className = "group-title";
+        title.textContent = group;
+        root.appendChild(title);
+
+        for (const m of metrics.filter((x) => x.group === group)) {
+          root.appendChild(metricRow(m));
+        }
+      }
+
+      // animate after layout
+      requestAnimationFrame(() => {
+        root.querySelectorAll(".metric-row").forEach((row) => {
+          const p = row.dataset.percentile;
+          const fill = row.querySelector(".bar-fill");
+          const bubble = row.querySelector(".bubble");
+          if (p === "" || p == null) {
+            fill.style.width = "0%";
+            bubble.style.left = "0%";
+            return;
+          }
+          const pct = Number(p);
+          fill.style.width = `${pct}%`;
+          bubble.style.left = `${pct}%`;
+        });
+      });
+    }
+
+    function metricRow(m) {
+      const row = document.createElement("div");
+      row.className = "metric-row";
+      const hasPct = m.percentile != null && !Number.isNaN(Number(m.percentile));
+      row.dataset.percentile = hasPct ? String(m.percentile) : "";
+
+      const color = hasPct ? percentileColor(m.percentile) : "#6b7583";
+      const label = document.createElement("div");
+      label.className = "metric-label";
+      label.textContent = m.label;
+
+      const barWrap = document.createElement("div");
+      barWrap.className = "bar-wrap";
+      const fill = document.createElement("div");
+      fill.className = "bar-fill";
+      fill.style.background = color;
+      const bubble = document.createElement("div");
+      bubble.className = "bubble" + (hasPct ? "" : " na");
+      bubble.style.background = color;
+      bubble.textContent = hasPct ? String(m.percentile) : "N/A";
+      barWrap.appendChild(fill);
+      barWrap.appendChild(bubble);
+
+      const value = document.createElement("div");
+      value.className = "metric-value";
+      value.textContent = m.formatted != null ? m.formatted : "—";
+
+      row.appendChild(label);
+      row.appendChild(barWrap);
+      row.appendChild(value);
+      return row;
+    }
+
+    function setupTabs() {
+      document.querySelectorAll(".toggle button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const type = btn.dataset.type;
+          const player = defaultTestDatPlayer(type);
+          if (player) selectPlayer(player.id, type);
+        });
+      });
+    }
+
+    function setupSearch() {
+      const input = document.getElementById("search");
+      const box = document.getElementById("search-results");
+
+      function close() {
+        box.classList.remove("open");
+        box.innerHTML = "";
+      }
+
+      input.addEventListener("input", () => {
+        const q = input.value.trim().toLowerCase();
+        if (q.length < 1) {
+          close();
+          return;
+        }
+        const hits = state.index
+          .filter((p) =>
+            String(p.name).toLowerCase().includes(q) ||
+            String(p.team).toLowerCase().includes(q)
+          )
+          .slice(0, 12);
+        box.innerHTML = "";
+        if (!hits.length) {
+          box.innerHTML = `<button type="button" disabled>No matches</button>`;
+          box.classList.add("open");
+          return;
+        }
+        for (const p of hits) {
+          const b = document.createElement("button");
+          b.type = "button";
+          const qualNote = p.qualified === false ? " · not qualified" : "";
+          b.innerHTML = `${escapeHtml(p.name)} <span class="meta">· ${escapeHtml(p.team)} · ${escapeHtml(p.type)}${qualNote}</span>`;
+          b.addEventListener("click", () => {
+            input.value = p.name;
+            close();
+            selectPlayer(p.id, p.type);
+          });
+          box.appendChild(b);
+        }
+        box.classList.add("open");
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".search")) close();
+      });
+    }
+
+    (async function init() {
+      setupTabs();
+      setupSearch();
+      const ok = await loadData();
+      if (!ok) return;
+      const player = defaultTestDatPlayer(state.type);
+      if (player) selectPlayer(player.id, state.type);
+      else showError("No players found in data JSON.");
+    })();
+  </script>
+</body>
+</html>
