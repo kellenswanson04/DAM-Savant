@@ -1,15 +1,23 @@
-# Large local model artifacts — keep on disk, do not publish to GitHub Pages
+# Editor
+.vscode/
+.cursor/
+
+# Large local model artifacts — keep on disk, do not publish
 models/*.pkl
 models/**/*.pkl
 
-# Enriched pitch caches (rebuilt by build_percentiles after apply_models)
+# Private / full-season inputs and outputs (never publish)
+data/Master2026.csv
+data/Master2026_enriched.parquet
+data/private/
 *_enriched.parquet
 data/*_enriched.parquet
-data/Master2026.csv
+
+# Optional local dumps
+DamSavant-TestData_enriched.parquet
 
 # Python
 __pycache__/
-*.py[cod]
 .venv/
 venv/
 

@@ -326,7 +326,7 @@
     <!-- FOCUS: Percentile Rankings -->
     <section class="panel" id="percentiles-panel" hidden>
       <h2>Percentile Rankings</h2>
-      <p class="subtitle" id="percentiles-subtitle">2026 season · among qualified players</p>
+      <p class="subtitle" id="percentiles-subtitle">Demo data (TEST_DAT) · among qualified players</p>
       <div id="percentiles"></div>
     </section>
 
@@ -503,11 +503,11 @@
       const qual = isQualified(player);
       if (qual) {
         sub.className = "subtitle";
-        sub.textContent = "2026 season · percentiles among qualified players";
+        sub.textContent = "Demo data (TEST_DAT) · percentiles among qualified players";
       } else {
         sub.className = "subtitle warn";
         sub.textContent =
-          "2026 season · not qualified (below min PA/BF) — raw values shown, percentiles N/A";
+          "Demo data · not qualified (below min PA/BF) — raw values shown, percentiles N/A";
       }
 
       const metrics = player.metrics || [];
