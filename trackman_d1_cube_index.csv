@@ -1,0 +1,309 @@
+trackman_code,college_name,full_college_name,cube_id,home_stadium_trackman,baseball_link
+TEN_VOL,Tennessee,University of Tennessee,20015,LindseyNelsonStadium,utsports.com/sports/baseball
+GEO_BUL,Georgia,University of Georgia,20350,UGeorgia,georgiadogs.com/sports/baseball
+FLA_GAT,Florida,University of Florida,20177,CondronBallpark,floridagators.com/sports/baseball
+WES_HIL,Western Kentucky,Western Kentucky University,20670,NickDenesField,wkusports.com/sports/baseball
+ARK_RAZ,Arkansas,University of Arkansas,20344,BaumStadium,arkansasrazorbacks.com/sport/m-basebl
+MIZ_TIG,Missouri,University of Missouri,20458,TaylorStadium,mutigers.com/sports/baseball
+MSU_BDG,Mississippi State,Mississippi State University,20147,MSST,hailstate.com/sports/baseball
+NOR_TAR,North Carolina,University of North Carolina,20006,UNC,goheels.com/sports/baseball
+LSU_TIG,LSU,Louisiana State University,20004,LSU,lsusports.net/sports/bsb
+TEX_RAI,Texas Tech,Texas Tech University,20169,DanLawField,texastech.com/sports/baseball
+MIA_HUR,Miami,University of Miami,20182,UofMiami,miamihurricanes.com/sports/baseball
+OLE_REB,Ole Miss,University of Mississippi,20085,OleMiss,olemisssports.com/sports/baseball
+RIC_SPI,Richmond,University of Richmond,20092,PittFieldUOR,richmondspiders.com/sports/baseball
+SOU_GAM,South Carolina,University of South Carolina,20091,UofSouthCarolina,gamecocksonline.com/sports/baseball
+SOU_TRO,USC,University of Southern California,20064,DedeauxField,usctrojans.com/sports/baseball
+VAN_COM,Vanderbilt,Vanderbilt University,20231,Vanderbilt,vucommodores.com/sports/baseball
+ARI_SUN,Arizona State,Arizona State University,20021,PhoenixMunicipal,thesundevils.com/sports/baseball
+ECU_PIR,East Carolina,East Carolina University,20384,ClarkLeClair,ecupirates.com/sports/baseball
+FAU_OWL,Florida Atlantic,Florida Atlantic University,20543,FAUBaseballStadium,fausports.com/sports/baseball
+GIT_YEL,Georgia Tech,Georgia Tech,20124,GeorgiaTech,ramblinwreck.com/sports/m-basebl
+JAC_GAM,Jacksonville State,Jacksonville State University,20131,RudyAbbottField,jaxstatesports.com/sports/baseball
+UCLA,UCLA,"University of California, Los Angeles (UCLA)",20054,UCLA,uclabruins.com/sports/baseball
+WIC_SHO,Wichita State,Wichita State University,20031,WichitaState,goshockers.com/sports/baseball
+BAY_BEA,Baylor,Baylor University,20287,Baylor,baylorbears.com/sports/baseball
+FLO_PAN,Florida Intl,Florida International University,20041,FIUBaseballStadium,fiusports.com/sports/baseball
+LOU_CAR,Louisville,University of Louisville,20457,JimPatterson,gocards.com/sports/baseball
+NOR_WOL,North Carolina State,North Carolina State University,20235,DoakField,gopack.com/sports/baseball
+STE_HAT,Stetson,Stetson University,20307,MelchingFielda,gohatters.com/sports/baseball
+TEX_AGG,Texas A&M,Texas A&M University,20023,Olsen,12thman.com/sports/baseball
+WAK_DEA,Wake Forest,Wake Forest University,20094,David F. Couch,godeacs.com/sports/baseball
+WOF_TER,Wofford,Wofford College,21091,WoffordCollege,woffordterriers.com/sports/baseball
+CLE_TIG,Clemson,Clemson University,20089,KingsmoreStadium,clemsontigers.com/sports/baseball
+DAY_FLY,Dayton,University of Dayton,20896,WoernerField,daytonflyers.com/sports/baseball
+MCN_COW,McNeese State,McNeese State University,20142,JoeMillerBallpark,mcneesesports.com/sports/baseball
+MER_BEA,Mercer,Mercer University,20246,MercerUniversity,mercerbears.com/sports/baseball
+MT,Memphis,University of Memphis,20018,FedExPark,gotigersgo.com/sports/baseball
+PUR_BOI,Purdue,Purdue University,20417,PurdueUniversity,purduesports.com/sports/baseball
+SAN_DON,San Francisco,University of San Francisco,20325,BenedettiDiamond,usfdons.com/sports/baseball
+STA_CAR,Stanford,Stanford University,20039,KleinField,gostanford.com/sports/baseball
+TCU_HFG,Texas Christian,Texas Christian University,20433,TCU,gofrogs.com/sports/baseball
+VIR_CAV,Virginia,University of Virginia,20194,DavenportField,virginiasports.com/sports/baseball
+ARI_WIL,Arizona,University of Arizona,20026,UArizona,arizonawildcats.com/sports/baseball
+ASU_RED,Arkansas State,Arkansas State University,20371,KellField,astateredwolves.com/sports/baseball
+AUB_TIG,Auburn,Auburn University,20071,PlainsmanPark,auburntigers.com/sports/baseball
+BEL_BRU,Belmont,Belmont University,20828,ESRosePark,belmontbruins.com/sports/baseball
+DUK_BLU,Duke,Duke University,20118,JackCoombs,goduke.com/sports/baseball
+FGCU,Florida Gulf Coast,Florida Gulf Coast University,21988,SwansonStadium,fgcuathletics.com/sports/baseball
+FLO_SEM,Florida State,Florida State University,20022,DickHowserStadium,seminoles.com/sports/baseball
+LIB_FLA,Liberty,Liberty University,20403,Liberty,libertyflames.com/sports/baseball
+LIN_UNI,Lindenwood,Lindenwood University,21037,LouBrockSportsComplex,lindenwoodlions.com/sports/baseball
+LOU_BUL,Louisiana Tech,Louisiana Tech University,20140,JCLoveFieldatPatPattersonPark,latechsports.com/sports/baseball
+LOU_CAJ,Louisiana,University of Louisiana at Lafayette,20648,LouisianaLafayette,ragincajuns.com/sports/baseball
+MTSU_BLU,Middle Tennessee,Middle Tennessee State University,20204,ReeseField,goblueraiders.com/sports/baseball
+OKL_SOO,Oklahoma,University of Oklahoma,20214,UofOklahoma,soonersports.com/sports/baseball
+OLD_MON,Old Dominion,Old Dominion University,20153,BudMethenyBBStad,odusports.com/sports/baseball
+TEX_BOB,Texas State,Texas State University,20016,TexasStateUniversity,txst.com/sports/baseball
+TEX_LON,Texas,University of Texas,20193,Texas,texaslonghorns.com/sports/baseball
+UAB_BLA,Alabama-Birmingham,University of Alabama-Birmingham,20439,YoungMemorialField,uabsports.com/sports/baseball
+CAL_MAT,Cal State Northridge,Cal State Northridge,20106,Matador Field,gomatadors.com/sports/baseball
+GEO_EAG,Georgia Southern,Georgia Southern University,20090,GeorgiaSouthern,gseagles.com/sports/baseball
+PAC_TIG,Pacific,University of the Pacific,20241,KleinFamilyField,pacifictigers.com/sports/baseball
+RIC_OWL,Rice,Rice University,20032,RiceUniversity,riceowls.com/sports/baseball
+RUT_SCA,Rutgers,Rutgers University,20097,BaintonField,scarletknights.com/sports/baseball
+SAL_JAG,South Alabama,University of South Alabama,20009,USouthAlabama,usajaguars.com/sports/baseball
+SAN_BRO,Santa Clara,Santa Clara University,20296,StephenSchottBBS,santaclarabroncos.com/sports/baseball
+UNL_REB,UNLV,University of Nevada-Las Vegas,20196,EarlEWilsonStadium,unlvrebels.com/sports/baseball
+USF_BUL,South Florida,University of South Florida,20353,USFBaseballStadium,gousfbulls.com/sports/baseball
+WIN_EAG,Winthrop,Winthrop University,20701,WinthropUniversity,winthropeagles.com/sports/baseball
+ABI_WIL,Abilene Christian,Abilene Christian University,20366,AbileneChristian,acusports.com/sports/baseball
+CHA_FOR,UNC Charlotte,University of North Carolina-Charlotte,20502,UNCCharlotte,charlotte49ers.com/sports/baseball
+DAL_PAT,Dallas Baptist,Dallas Baptist University,20117,DallasBaptist,dbupatriots.com/sports/baseball
+GRA_CAN,Grand Canyon,Grand Canyon University,20125,BrazellField,gculopes.com/sports/baseball
+HIG_PAN,High Point,High Point University,21090,HighPointUniversity,highpointpanthers.com/sports/baseball
+ILL_ILL,Illinois,University of Illinois,20178,IllinoisField,fightingillini.com/sports/baseball
+OKL_COW,Oklahoma State,Oklahoma State University,20093,OKState,okstate.com/sports/baseball
+SAM_BUL,Samford,Samford University,20053,SamfordUniversity,samfordsports.com/sports/baseball
+SOU_LIO,SE Louisiana,Southeastern Louisiana University,20294,AlumniField,lionsports.net/sports/baseball
+SOU_RED,SE Missouri State,Southeast Missouri State University,20245,SEMissouriState,semoredhawks.com/sports/baseball
+STM_GAE,St. Mary's CA,St. Mary's College of California,20217,RonaldGallagherStad,smcgaels.com/sports/baseball
+TAR_TEX,Tarleton State,Tarleton State University,20168,TarletonBBComplex,tarletonsports.com/sports/baseball
+TRO_TRJ,Troy,Troy University,20336,RiddlePaceField,troytrojans.com/sports/baseball
+ULM_WAR,Louisiana-Monroe,University of Louisiana-Monroe,20456,WarHawkField,ulmwarhawks.com/sports/baseball
+UNC_SEA,UNC Wilmington,University of North Carolina at Wilmington,20652,BrooksField,uncwsports.com/sports/baseball
+ALA_CRI,Alabama,University of Alabama,20048,SwellThomasStadium,rolltide.com/sports/baseball
+ALA_LIO,North Alabama,University of North Alabama,20095,MikeDLaneField,roarlions.com/sports/baseball
+APP_MOU,Appalachian State,Appalachian State University,20370,JimBettieSmith,appstatesports.com/sports/baseball
+CHA_BUC,Charleston Southern,Charleston Southern University,20522,CSUBallparkNielsen,csusports.com/sports/baseball
+COA_CHA,Coastal Carolina,Coastal Carolina University,20319,SpringsBrooksStadium,goccusports.com/sports/baseball
+COL_CHA,College of Charleston,College of Charleston,21014,BallparkAtPatriotPoint,cofcsports.com/sports/baseball
+FRE_BUL,Fresno State,Fresno State University,20033,PeteBeidenField,gobulldogs.com/sports/baseball
+HOU_COU,Houston,University of Houston,20254,UofHouston,uhcougars.com/sports/baseball
+IOW_HAW,Iowa,University of Iowa,20179,DuaneBanks,hawkeyesports.com/sports/baseball
+JMU_DUK,James Madison,James Madison University,20132,EagleFieldJMU,jmusports.com/sports/baseball
+LAM_CAR,Lamar,Lamar University,20040,LamarUniversity,lamarcardinals.com/sports/baseball
+NOF_OSP,North Florida,University of North Florida,20342,UNorthFlorida,unfospreys.com/sports/baseball
+NOT_IRI,Notre Dame,University of Notre Dame,20151,FrankEck,fightingirish.com/sports/baseball
+ORE_BEA,Oregon State,Oregon State University,20272,GossStadium,osubeavers.com/sports/baseball
+SAN_GAU,UC Santa Barbara,University of California-Santa Barbara,20304,CaesarUyesaka,ucsbgauchos.com/sports/baseball
+TEN_TEC,Tennessee Tech,Tennessee Technological University,20249,BushStadium,ttusports.com/sports/bsb/2025-26
+TUL_GRE,Tulane,Tulane University,20173,Tulane,tulanegreenwave.com/sports/baseball
+UCF_KNI,Central Florida,University of Central Florida,20443,JohnEulianoPark,ucfknights.com/sports/baseball
+VIR_TEC,Virginia Tech,Virginia Tech,20293,VATech,hokiesports.com/sports/baseball
+WCC,Western Carolina,Western Carolina University,20485,HennonStadium,catamountsports.com/sports/baseball
+ALA_HOR,Alabama State,Alabama State University,20368,AlabamaState,bamastatesports.com/sports/baseball
+ARL_MAV,UT Arlington,University of Texas-Arlington,20659,UTArlington,utamavs.com/sports/baseball
+CAL_BEA,California,University of California,20008,CalBerkeley,calbears.com/sports/baseball
+CAL_LAN,Cal Baptist,California Baptist University,20521,705-CalBaptistBaseballField,cbulancers.com/sports/baseball
+CAM_CAM,Campbell,Campbell University,20880,JimPerry,gocamels.com/sports/baseball
+FOR_RAM,Fordham,Fordham University,20122,FordhamUniversity,fordhamsports.com/sports/baseball
+GEO_COL,George Washington,George Washington University,20070,TuckerFieldatBarcroftPark,gwsports.com/sports/baseball
+KAN_WIL,Kansas State,Kansas State University,20398,KansasState,kstatesports.com:443/sports/baseball
+KEN_OWL,Kennesaw State,Kennesaw State University,20134,KennesawState,ksuowls.com/sports/baseball
+LON_LAN,Longwood,Longwood University,20276,BuddyBoldingStadium,longwoodlancers.com/sports/baseball
+MAR_THU,Marshall,Marshall University,20240,JackCookField,herdzone.com/sports/baseball
+NAV_MID,Navy,US Naval Academy,20410,USNavalAcademy,navysports.com/sports/baseball
+NEB,Nebraska,University of Nebraska,20066,UNebraska,huskers.com/sports/baseball
+NEW_PRI,New Orleans,University of New Orleans,20498,MaestriField,unoprivateers.com/sports/baseball
+NIC_COL,Nicholls State,Nicholls State University,20216,BenMeyerDiamond,geauxcolonels.com/sports/baseball
+NMS_AGG,New Mexico State,New Mexico State University,20491,PresleyAskewField,nmstatesports.com/sports/baseball
+ORA_GOL,Oral Roberts,Oral Roberts University,20024,JLJohnsonStadium,oruathletics.com/sports/baseball
+RAD_HIG,Radford,Radford University,20606,CarterMemorial,radfordathletics.com/sports/baseball
+SAN_AZT,San Diego State,San Diego State University,20001,TonyGwynnStadium,goaztecs.com/sports/baseball
+SOU_GOL,Southern Miss,University of Southern Mississippi,20049,HillDensonField,southernmiss.com/sports/baseball
+UNC_SPA,UNC Greensboro,University of North Carolina-Greensboro,20215,UNCGreensboro,uncgspartans.com/sports/baseball
+VCU_RAM,VCU,Virginia Commonwealth University,20072,TheDiamond,vcuathletics.com/sports/baseball
+VIR_KEY,Virginia Military,Virginia Military Institute,20665,GrayMinorStadium,vmikeydets.com/sports/baseball
+WAS_HUS,Washington,University of Washington,20318,UofWashington,gohuskies.com/sports/baseball
+BOC_EAG,Boston College,Boston College,20291,HarringtonVillage,bceagles.com/sports/baseball
+CAL_MUS,Cal Poly,Cal Poly San Luis Obispo,20740,BaggettStadium,gopoly.com/sports/baseball
+CSU_BAK,Cal State Bakersfield,California State University-Bakersfield,21135,HardtField,gorunners.com/sports/baseball
+ELO_PHO,Elon,Elon University,20537,LathamPark,elonphoenix.com/sports/baseball
+KEN_WIL,Kentucky,University of Kentucky,20017,UKentucky,ukathletics.com/sports/baseball
+LIP_BIS,Lipscomb,Lipscomb University,20846,Lipscomb,lipscombsports.com/sports/baseball
+LON_DIR,Long Beach State,Long Beach State University,20010,BlairField,longbeachstate.com/sports/baseball
+LOY_LIO,Loyola Marymount,Loyola Marymount University,20065,LoyolaMarymount,lmulions.com/sports/baseball
+ORE_DUC,Oregon,University of Oregon,20465,PKPark,goducks.com/sports/baseball
+UIC_FLA,Illinois-Chicago,University of Illinois-Chicago,20891,CurtisGrandisonStadium,uicflames.com/sports/baseball
+CAL_ANT,UC Irvine,University of California-Irvine,20029,AnteaterBallpark,ucirvinesports.com/sports/baseball
+CAL_FUL,Cal State Fullerton,Cal State Fullerton,20100,GoodwinField,fullertontitans.com/sports/baseball
+CIN_BEA,Cincinnati,University of Cincinnati,20357,UCincinnati,gobearcats.com/sports/baseball
+CIT_BUL,Citadel,The Citadel,20334,RileyPark,citadelsports.com/sports/baseball
+DAV_WIL,Davidson,Davidson College,20529,WilsonField,davidsonwildcats.com/sports/baseball
+DEL_BLU,Delaware,University of Delaware,20078,BobHannahStadium,bluehens.com/sports/baseball
+GEO_PAN,Georgia State,Georgia State University,21026,GeorgiaState,georgiastatesports.com/sports/baseball
+IWC,Incarnate Word,University of the Incarnate Word,20904,SullivanField,uiwcardinals.com/sports/baseball
+KAN_JAY,Kansas,University of Kansas,20454,KansasUniversity,kuathletics.com/sports/baseball
+LIT_TRO,Little Rock,University of Arkansas-Little Rock,20492,GaryHoganField,lrtrojans.com/sports/baseball
+NOR_DEM,Northwestern State,Northwestern State University,20317,BrownStroudField,nsudemons.com/sports/baseball
+OSU_BUC,Ohio State,Ohio State University,20152,NickSwisherField,ohiostatebuckeyes.com/sports/baseball
+QUN_RYL,Queens of NC,Queens College,22522,StickWilliamsField,queensathletics.com/sports/baseball
+SLU_BILL,Saint Louis,Saint Louis University,20500,StLouisUniversity,slubillikens.com/sports/baseball
+CAL_AGO,UC Davis,University of California-Davis,20442,PhilSwimleyFieldatDobbinsStadium,ucdavisaggies.com/sports/baseball
+CEN_MIC,Central Michigan,Central Michigan University,20270,KeilitzField,cmuchippewas.com/sports/baseball
+DIX_STE,Utah Tech,Utah Tech University,20320,BruceHurst,utahtechtrailblazers.com/sports/baseball
+ETS_BUC,East Tennessee state,East Tennessee State University,20385,EastTennesseeState,etsubucs.com/sports/baseball
+MIS_BEA,Missouri State,Missouri State University,20219,Hammons,missouristatebears.com/sports/baseball
+SAC_HOR,Sacramento State,Cal State Sacramento,20419,Hornet Stadium,hornetsports.com/sports/baseball
+SAN_TOR,San Diego,University of San Diego,20187,UofSanDiego,usdtoreros.com/sports/baseball
+SET_PIR,Seton Hall,Seton Hall University,20165,OwenTCarrollField,shupirates.com/sports/baseball
+SIU_SAL,Southern Illinois,Southern Illinois University,20005,ItchyJonesStadium,siusalukis.com/sports/baseball
+SOU_IND16,Southern Indiana,University of Southern Indiana,20191,USIField,usiscreamingeagles.com/sports/baseball
+STE_LUM,Stephen F. Austin,Stephen F. Austin University,20429,JayceesField,sfajacks.com/sports/baseball
+STJ_HAW,Saint Joseph's,Saint Joseph's University,20218,JohnWSmithsonField,sjuhawks.com/sports/baseball
+UTS_ROA,UT San Antonio,University of Texas-San Antonio,21083,UTSanAntonio,goutsa.com/sports/baseball
+WM_TRI,William and Mary,College of William and Mary,20486,PlumeriPark,tribeathletics.com/sports/baseball
+BIN_BEA,Binghamton,Binghamton University,20886,BinghamtonUniversity,binghamtonbearcats.com/sports/baseball
+CRE_BLU,Creighton,Creighton University,20115,CharlesSchwabField,gocreighton.com/sports/baseball
+EKU_COL,Eastern Kentucky,Eastern Kentucky University,20175,EarleCombsStadium,ekusports.com/sports/baseball
+HBU_HUS,Houston Christian,Houston Baptist University,20952,HuskyField,hcuhuskies.com/sports/baseball
+KS_GF,Kent State,Kent State University,20135,OlgaMuralField,kentstatesports.com/sports/baseball
+NOR_HUS,Northeastern,Northeastern University,20328,FriedmanDiamond,nuhuskies.com/sports/baseball
+PIT_PAN,Pittsburgh,University of Pittsburgh,20358,CharlesCost,pittsburghpanthers.com/sports/baseball
+ARM_BLA,Army,US Military Academy,21097,ArmyWestPoint,goarmywestpoint.com/sports/baseball
+BRY_BUL,Bryant,Bryant University,21866,BryantUniversity,bryantbulldogs.com/sports/baseball
+BUC_BIS,Bucknell,Bucknell University,20518,DepewField,bucknellbison.com/sports/baseball
+IU,Indiana,Indiana University,20452,Bart Kaufman Field,iuhoosiers.com/sports/baseball
+MIA_RED,Miami-Ohio,Miami University Ohio,20251,McKieFieldStad,miamiredhawks.com/sports/baseball
+MIN_GOL,Minnesota,University of Minnesota,20011,SiebertField,gophersports.com/sports/baseball
+NEV_WOL,Nevada,University of Nevada,20255,DonWeirField,nevadawolfpack.com/sports/baseball
+PRE_BLH,Presbyterian,Presbyterian College,21656,PresbyterianCollege,gobluehose.com/sports/baseball
+SEA_RED,Seattle,Seattle University,21265,SeattleUniversity,goseattleu.com/sports/baseball
+SOU_COU,SIU Edwardsville,SIUE Edwardsville,20190,RoyELeeField,siuecougars.com/sports/baseball
+UTA_UTE,Utah,University of Utah,20472,AmericaFirstBallpark,utahutes.com/sports/baseball
+UTA_WOL,Utah Valley,Utah Valley University,20966,UCCUBallpark,gouvu.com/sports/baseball
+AUS_GOV,Austin Peay,Austin Peay State University,20373,RaymondHand,letsgopeay.com/sports/baseball
+BRO_BEA,Brown,Brown University,20361,MurrayStadium,brownbears.com/sports/baseball
+BUT_BUL,Butler,Butler University,20705,BulldogPark,butlersports.com/sports/baseball
+CSD_TRI,UC San Diego,University of California-San Diego,20644,UCSanDiego,ucsdtritons.com/sports/baseball
+EVA_ACE,Evansville,University of Evansville,20176,EvansvilleU,gopurpleaces.com/sports/baseball
+MIC_SPA,Michigan State,Michigan State University,20145,MichiganState,msuspartans.com/sports/baseball
+MON_HAW,Monmouth NJ,Monmouth University,22104,MonmouthU,monmouthhawks.com/sports/baseball
+MSM_MTN,Mount St. Mary's,Mount Saint Mary College,21052,ETStrawFamilyStadium,mountathletics.com/sports/baseball
+MUR_RAC,Murray State,Murray State University,20248,ReaganField,goracers.com/sports/baseball
+NOR_CAT,Northwestern,Northwestern University,20037,Northwestern,nusports.com/sports/baseball
+PEN_NIT,Penn State,Penn State University,20348,LubranoPark,gopsusports.com/sports/baseball
+STJ_RED,St. John's,St. John's University,20036,JackKaiser,redstormsports.com/sports/baseball
+UMBC_RET,UMBC,University of Maryland-Baltimore County,20297,AlumniFieldUMBC,umbcretrievers.com/sports/baseball
+UTR_VAQ,UTRGV,University of Texas-Rio Grande Valley,20809,UTRGVStadium,goutrgv.com/sports/baseball
+WES_MOU,West Virginia,West Virginia University,20195,WestVirginia,wvusports.com/sports/baseball
+AIR_FOR,Air Force,United States Air Force Academy,20367,FalconField,goairforcefalcons.com/sports/baseball
+BYU_COU,Brigham Young,Brigham Young University,20376,BrighamYoung,byucougars.com/sports/baseball
+EMU_EAG,Eastern Michigan,Eastern Michigan University,20447,OestrikeStadium,emueagles.com/sports/baseball
+GEO_PAT,George Mason,George Mason University,20123,SpuhlerFieldMain,gomason.com/sports/baseball
+MAR_TER,Maryland,University of Maryland,20213,BobSmithStadium,umterps.com/sports/baseball
+MIC_WOL,Michigan,University of Michigan,20183,RayFisher,mgoblue.com/sports/baseball
+TOL_ROC,Toledo,University of Toledo,20262,ScottPark,utrockets.com/sports/baseball
+TOW_TIG,Towson,Towson University,20435,John B. Schuerholz Park,towsontigers.com/sports/baseball
+WRI_RAI,Wright State,Wright State University,20030,NischwitzField,wsuraiders.com/sports/baseball
+XAV_MUS,Xavier,Xavier University,20506,HaydenField,goxavier.com/sports/baseball
+AKR_ZIP,Akron,University of Akron,20438,UofAkron,gozips.com/sports/baseball
+IND_SYC,Indiana State,Indiana State University,20256,IndianaState,gosycamores.com/sports/baseball
+MOR_EAG,Morehead State,Morehead State University,20588,AllenField,msueagles.com/sports/baseball
+OHI_BOB,Ohio,Ohio University,20499,BobWrenStadium,ohiobobcats.com/sports/baseball
+RHO_RAM,Rhode Island,University of Rhode Island,20466,BillBeckField,gorhody.com/sports/baseball
+UCO_HUS,Connecticut,University of Connecticut,20223,UConn,uconnhuskies.com/sports/baseball
+LAF_LEP,Lafayette,Lafayette College,21098,HiltonRahnField,goleopards.com/sports/baseball
+NIU_HUS,Northern Illinois,Northern Illinois University,20463,NorthernIllinois,niuhuskies.com/sports/baseball
+PEN_QUA,Penn,University of Pennsylvania,20185,UofPennsylvania,pennathletics.com/sports/baseball
+PEP_WAV,Pepperdine,Pepperdine University,20074,704EddieDField,pepperdinewaves.com/sports/baseball
+USC_UPS,USC Upstate,University of South Carolina-Upstate,21767,HarleyPark,upstatespartans.com/sports/baseball
+VIL_WIL,Villanova,Villanova University,20198,Villanova,villanova.com/sports/baseball
+YAL_BUL,Yale,Yale University,20314,GeorgeHWBush48Field,yalebulldogs.com/sports/baseball
+HOF_PRI,Hofstra,Hofstra University,20393,UniversityField,gohofstra.com/sports/baseball
+ILL_RED,Illinois State,Illinois State University,20129,IllinoisStateUniversity,goredbirds.com/sports/baseball
+OAK_GOL,Oakland,Oakland University,21632,OaklandBaseballField,goldengrizzlies.com/sports/baseball
+PRI_TIG,Princeton,Princeton University,20326,ClarkeField,goprincetontigers.com/sports/baseball
+COL_LION,Columbia,Columbia University,21931,Robertson Field,gocolumbialions.com/sports/baseball
+COR_BRE,Cornell,Cornell University,20295,BoothBaseballField,cornellbigred.com/sports/baseball
+EIU_PAN,Eastern Illinois,Eastern Illinois University,20174,CoachesStadium,eiupanthers.com/sports/baseball
+GON_BUL,Gonzaga,Gonzaga University,20239,PattersonBaseballComplex,gozags.com/sports/baseball
+LON_ISL22,Long Island,Long Island University-Brooklyn Campus,20779,LIUField,liuathletics.com/sports/baseball
+LEH_MOU,Lehigh,Lehigh University,20401,J.DavidWalkerField,lehighsports.com/sports/baseball
+UNO_MAV,Nebraska-Omaha,University of Nebraska-Omaha,20460,TalAndersonField,omavs.com/sports/baseball
+NIA_EAG,Niagara,Niagara University,21054,BoboField,purpleeagles.com/sports/baseball
+QUI_BOB,Quinnipiac,Quinnipiac University,20288,QuinnipiacBBField,gobobcats.com/sports/baseball
+VAL_CRU,Valparaiso,Valparaiso University,20503,EmoryGBauerField,valpoathletics.com/sports/baseball
+HAR_CRI,Harvard,Harvard University,20257,ODonnellFieldHarvard,gocrimson.com/sports/baseball
+MEX_LOB,New Mexico,University of New Mexico,20266,SantaAnaStarField,golobos.com/sports/baseball
+BRA_BRA,Bradley,Bradley University,20242,DozerPark,bradleybraves.com/sports/baseball
+NOR_BIS,North Dakota State,North Dakota State University,20413,NewmanOutdoorField,gobison.com/sports/baseball
+YSU_PEN,Youngstown State,Youngstown State University,20488,EastwoodField,ysusports.com/sports/baseball
+SBU_SEA,Stony Brook,Stony Brook University,20631,JoeNathanField,stonybrookathletics.com/sports/baseball
+UNI_WES,West Georgia,University of West Georgia,20824,UofWestGeorgia,uwgathletics.com/sports/baseball
+CEN_BEA,Central Arkansas,University of Central Arkansas,20494,BearStadium,ucasports.com/sports/baseball
+POR_PIL,Portland,University of Portland,20186,,portlandpilots.com/sports/baseball
+ALA_ANM,Alabama A&M,Alabama A&M University,20770,,aamusports.com/sports/baseball
+ALB_GRE,Albany,University at Albany,20881,,ualbanysports.com/sports/baseball
+BAL_CAR,Ball State,Ball State University,20103,,ballstatesports.com/sports/baseball
+DAR_GRE,Dartmouth,Dartmouth College,20038,,dartmouthsports.com/sports/baseball
+GRA_TIG,Grambling State,Grambling State University,20083,,gsutigers.com/sports/baseball
+MAN_JAS,Manhattan,Manhattan College,20790,,gojaspers.com/sports/baseball
+NOR_AGG,North Carolina A&T,North Carolina A&T State University,20412,,ncataggies.com/sports/baseball
+TEX_ISL,Texas A&M Corpus Christi,Texas A&M University-Corpus Christi,22240,,goislanders.com/sports/baseball
+UMA_AMH,Massachusetts,University of Massachusetts,20181,,umassathletics.com/sports/baseball
+WAS_COU,Washington State,Washington State University,20057,,wsucougars.com/sports/baseball
+WMI_BRO,Western Michigan,Western Michigan University,20277,,wmubroncos.com/sports/baseball
+ALC_BRA,Alcorn State,Alcorn State University,20369,,alcornsports.com/sports/baseball
+ARK_LIO,Arkansas-Pine Bluff,University of Arkansas-Pine Bluff,20440,,uapblionsroar.com/sports/baseball
+BEL_KNI,Bellarmine,Bellarmine University,20716,,athletics.bellarmine.edu/sports/baseball
+BET_WIL,Bethune Cookman,Bethune Cookman University,20374,,bcuathletics.com/sports/baseball
+BGS_FAL,Bowling Green,Bowling Green State University,20280,,bgsufalcons.com/sports/baseball
+CAL_HIG,UC Riverside,University of California-Riverside,20232,,gohighlanders.com/sports/baseball
+CAN_GRI,Canisius,Canisius College,21093,,gogriffs.com/sports/baseball
+CCU_BLD,Central Connecticut,Central Connecticut State University,20108,,ccsubluedevils.com/sports/bsb/2025-26
+COP_STA,Coppin State,Coppin State College,21094,,coppinstatesports.com/sports/baseball
+DEL_HOR,Delaware State,Delaware State University,20383,,dsuhornets.com/sports/baseball
+FAI_STA,Fairfield,Fairfield University,20835,,fairfieldstags.com/sports/baseball
+FDU_KNI,Fairleigh Dickinson,Fairleigh Dickinson University,20982,,fduknights.com/sports/baseball
+FLO_RAT,Florida A&M,Florida A&M University,20079,,famuathletics.com/sports/baseball
+GAR_RUN,Gardner-Webb,Gardner-Webb University,21025,,gwusports.com/sports/baseball
+GEO_HOY,Georgetown,Georgetown University,20489,,guhoyas.com/sports/baseball
+HAW_WAR,Hawaii,University of Hawaii,20450,,hawaiiathletics.com/sports/baseball
+HOL_CRU,Holy Cross,College of the Holy Cross,20800,,goholycross.com/sports/baseball
+ION_GAE,Iona,Iona College,20565,,ionagaels.com/sports/baseball
+JAC_TIG,Jackson State,Jackson State University,20396,,gojsutigers.com/sports/baseball
+JUD,Jacksonville,Jacksonville University,20566,,judolphins.com/sports/baseball
+LAS_EXS,La Salle,La Salle University,21089,,goexplorers.com/sports/baseball
+MAI_BLA,Maine,University of Maine,20180,,goblackbears.com/sports/baseball
+MAR_HAW,Maryland-Eastern Shore,University of Maryland-Eastern Shore,21095,,umeshawksports.com/sports/baseball
+MAR_RED,Marist,Marist College,20577,,goredfoxes.com/sports/baseball
+MER_COL1,Merrimack,Merrimack University,20301,,merrimackathletics.com/sports/baseball
+MER_UNI,Mercyhurst,Mercyhurst University,20002,,hurstathletics.com/sports/baseball
+MIS_DEL,Mississippi Valley,Mississippi Valley State University,20408,,mvsusports.com/sports/baseball
+MOY_MOY,Le Moyne,Le Moyne College,20573,,lemoynedolphins.com/sports/baseball
+NCA_BUL,UNC Asheville,University of North Carolina-Asheville,20861,,uncabulldogs.com/sports/baseball
+NCB,Northern Colorado,University of Northern Colorado,20462,,uncbears.com/sports/baseball
+NEW_HAV,New Haven,University of New Haven,20765,,newhavenchargers.com/sports/baseball
+NJI_HIG,New Jersey Tech,New Jersey Institute of Technology,22122,,njithighlanders.com/sports/baseball
+NOK_NOR,Northern Kentucky,Northern Kentucky University,20860,,nkunorse.com/sports/baseball
+NOR_SPA,Norfolk State,Norfolk State University,20411,,nsuspartans.com/sports/baseball
+PRA_PAN,Prairie View A&M,Prairie View A&M University,20771,,pvpanthers.com/sports/baseball
+RID_BRO,Rider,Rider University,20739,,gobroncs.com/sports/baseball
+SAC_PIO,Sacred Heart,Sacred Heart University,20610,,sacredheartpioneers.com/sports/baseball
+SAM_BEA,Sam Houston State,Sam Houston State University,20258,,gobearkats.com/sports/baseball
+SAN_SPA,San Jose State,San Jose State University,20161,,sjsuspartans.com/sports/baseball
+SIE_SAI,Siena,Siena College,20615,,sienasaints.com/sports/baseball
+SOU_JAC,South Dakota State,South Dakota State University,20425,,gojacks.com/sports/baseball
+SOU_JAG,Southern,Southern University,20428,,gojagsports.com/sports/baseball
+SPU_PEA,Saint Peter's,Saint Peter's University,21092,,saintpeterspeacocks.com/sports/baseball
+STB_BON,St. Bonaventure,St. Bonaventure University,20734,,gobonnies.com/sports/baseball
+STO_COL,Stonehill,Stonehill College,22231,,stonehillskyhawks.com/sports/baseball
+TEX_TIG,Texas Southern,Texas Southern University,20434,,tsusports.com/sports/baseball
+THO_M,St. Thomas-MN,University of St. Thomas (MN),20363,,tommiesports.com/sports/baseball
+UMASS_RIV,Mass-Lowell,University of Massachusetts-Lowell,20346,,goriverhawks.com/sports/baseball
+UTM_SKY,Tennessee-Martin,University of Tennessee-Martin,22297,,utmsports.com/sports/baseball
+UWM_PAN,Milwaukee,University of Wisconsin-Milwaukee,20911,,mkepanthers.com/sports/baseball
+WAG_SEA,Wagner,Wagner College,21096,,wagnerathletics.com/sports/baseball
+WIU_LEA,Western Illinois,Western Illinois University,20474,,goleathernecks.com/sports/baseball

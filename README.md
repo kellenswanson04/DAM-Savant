@@ -8,7 +8,8 @@ Baseball Savant-style **player percentile pages**. Static HTML/CSS/JS for GitHub
 
 ```
 DAM-Savant/
-  index.html              # Player page (percentile rankings)
+  index.html              # Player page (identity card, counting stats, percentiles)
+  build_player_cards.py   # Join scraped roster bios to 2026 counting stats
   build_percentiles.py    # Aggregate pitches → percentile JSON
   apply_models.py         # Score raw TrackMan with local .pkl models
   stuff_plus.py           # Required to unpickle Stuff+ models
@@ -33,6 +34,21 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Defaults to the top-PA **TEST_DAT** hitter; use the **Pitcher** tab for the top-BF TEST_DAT pitcher.
+
+## Local combined preview (private)
+
+The local page combines scraped roster cards with TrackMan percentiles. Both stay under `data/private/`, so the public demo JSON in `data/` is unchanged.
+
+```bash
+python build_player_cards.py
+python build_percentiles.py --hitters data/Master2026.csv --pitchers data/Master2026.csv --out-dir data/private --min-pa 50 --min-bf 50
+python build_player_charts.py
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000). The page matches each roster player to a percentile row by name and team, then shows the identity card, 2026 counting stats, and percentile bars together. Hitters also get a Goss Stadium spray chart and a season xwOBA line that starts after 5 PA, with the league-average line. Pitchers get the induced-break movement profile, using `data/private/avg_percentiles_cache.pkl` for the 2026 pitch-type averages. GitHub Pages has no private JSON, so the live site keeps the demo percentile players.
+
+Rebuild the percentile files after a new `Master2026.csv` or model pass. Rebuild the player cards after a new roster or stats scrape. Rebuild the chart files after a new enriched TrackMan cache.
 
 ## Full-season (private — do not overwrite demo `data/`)
 

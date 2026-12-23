@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DAM-Savant · Player Percentiles</title>
+  <title>DAM-Savant · Player Page</title>
   <style>
     :root {
       --bg: #0f1419;
       --bg-elev: #171d25;
       --panel: #1c2430;
+      --panel-2: #161d27;
       --text: #e8eef5;
       --muted: #8b9aab;
       --line: #2a3544;
       --track: #3a4656;
       --blue: #3d6cf0;
       --red: #e03c3c;
-      --mid: #d7dde5;
       --accent: #c8a45a;
       --radius: 10px;
       --font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
@@ -35,9 +35,9 @@
     }
 
     .wrap {
-      max-width: 920px;
+      max-width: 1480px;
       margin: 0 auto;
-      padding: 1.25rem 1rem 3rem;
+      padding: 1.1rem 1rem 3rem;
     }
 
     header.app-bar {
@@ -46,15 +46,23 @@
       gap: 0.75rem 1rem;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 1.25rem;
+      margin-bottom: 0.85rem;
     }
 
     .brand {
       font-weight: 700;
       letter-spacing: 0.04em;
-      font-size: 1.05rem;
+      font-size: 1.15rem;
     }
     .brand span { color: var(--accent); }
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0;
+      font-size: 0.75rem;
+      margin-top: 0.1rem;
+    }
 
     .controls {
       display: flex;
@@ -86,7 +94,7 @@
 
     .search {
       position: relative;
-      min-width: min(260px, 100%);
+      min-width: min(280px, 100%);
     }
     .search input {
       width: 100%;
@@ -106,7 +114,7 @@
       background: var(--bg-elev);
       border: 1px solid var(--line);
       border-radius: 8px;
-      max-height: 240px;
+      max-height: 280px;
       overflow: auto;
       display: none;
     }
@@ -123,7 +131,8 @@
       font: inherit;
       font-size: 0.9rem;
     }
-    .search-results button:hover { background: #243044; }
+    .search-results button:hover,
+    .search-results button:focus { background: #243044; }
     .search-results .meta { color: var(--muted); font-size: 0.8rem; }
 
     .error {
@@ -143,27 +152,122 @@
       border-radius: 4px;
     }
 
-    .player-header {
-      background: linear-gradient(135deg, #1e2838, #18202c);
+    .note {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin: 0 0 0.9rem;
+    }
+
+    .player-grid {
+      display: grid;
+      grid-template-columns: 320px minmax(340px, 1fr) 400px;
+      gap: 0.85rem;
+      align-items: start;
+    }
+    .player-grid > *,
+    .left-col,
+    .right-col,
+    .identity,
+    .stats-panel,
+    section.panel {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .left-col,
+    .right-col {
+      display: grid;
+      gap: 0.85rem;
+      align-content: start;
+    }
+    .identity,
+    .stats-panel {
+      overflow: hidden;
+    }
+    .stats-panel .table-scroll {
+      max-width: 100%;
+    }
+
+    .identity {
+      background: var(--panel);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 1.1rem 1.2rem;
-      margin-bottom: 1.25rem;
+      overflow: visible;
     }
-    .player-header h1 {
-      margin: 0 0 0.35rem;
-      font-size: clamp(1.4rem, 3vw, 1.85rem);
+    .banner {
+      height: 92px;
+      background:
+        linear-gradient(180deg, rgba(15,20,25,0.15), rgba(15,20,25,0.72)),
+        linear-gradient(135deg, #243044, #1a2433 55%, #2a2218);
+      position: relative;
+    }
+    .banner-team {
+      position: absolute;
+      left: 1rem;
+      bottom: 0.55rem;
+      color: #d7c08a;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .headshot-wrap {
+      width: 108px;
+      height: 108px;
+      margin: -54px auto 0.65rem;
+      position: relative;
+    }
+    .headshot,
+    .headshot-fallback {
+      width: 108px;
+      height: 108px;
+      border-radius: 50%;
+      border: 3px solid var(--panel);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+      background: #243044;
+    }
+    .headshot {
+      object-fit: cover;
+      display: block;
+    }
+    .headshot-fallback {
+      display: grid;
+      place-items: center;
       font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      font-size: 1.4rem;
     }
-    .player-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem 1rem;
+    .identity-body {
+      padding: 0 1.1rem 1.1rem;
+      text-align: center;
+    }
+    .identity h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .identity-line {
+      margin: 0.35rem 0 0.7rem;
       color: var(--muted);
       font-size: 0.95rem;
-      align-items: center;
     }
-    .player-meta strong { color: var(--text); font-weight: 600; }
+    .identity-line strong { color: var(--text); font-weight: 600; }
+    .bio-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.25rem 0.55rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-bottom: 0.35rem;
+    }
+    .bio-row strong { color: var(--text); font-weight: 600; }
+    .hometown {
+      margin: 0 0 0.2rem;
+      color: var(--muted);
+      font-size: 0.84rem;
+      line-height: 1.35;
+    }
     .qual-badge {
       display: inline-block;
       font-size: 0.72rem;
@@ -184,23 +288,135 @@
       background: rgba(107, 117, 131, 0.35);
       border-color: #5a6573;
     }
+
+    .stats-block { text-align: left; }
+    .stats-block h2,
+    section.panel h2 {
+      margin: 0 0 0.15rem;
+      font-size: 1.05rem;
+    }
+    .stats-block .subtitle,
+    section.panel .subtitle {
+      margin: 0 0 0.7rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
     .subtitle.warn { color: #c9b48a; }
+    .table-scroll { overflow-x: auto; }
+    .stats-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.88rem;
+    }
+    .stats-table th,
+    .stats-table td {
+      padding: 0.38rem 0.28rem;
+      border-bottom: 1px solid var(--line);
+      text-align: right;
+    }
+    .stats-table th:first-child,
+    .stats-table td:first-child { text-align: left; }
+    .stats-table th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    .stats-empty {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin: 0;
+    }
+    .bio-link {
+      display: inline-block;
+      margin-top: 0.7rem;
+      color: #9db4d8;
+      font-size: 0.82rem;
+    }
+    .bio-link[hidden] { display: none; }
+    .stats-panel[hidden],
+    .hometown[hidden],
+    .chart-panel[hidden] { display: none; }
+    .stats-panel { grid-column: 1 / -1; padding-bottom: 0.85rem; }
+    .stats-panel .stats-table { font-size: 0.78rem; }
+
+    .chart-panel canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      background: #121820;
+    }
+    .spray-stage {
+      width: 100%;
+      background: #121820;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .spray-stage canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hit-legend,
+    .pitch-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.8rem;
+      margin: 0.65rem 0 0.2rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    .hit-legend span,
+    .pitch-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .pitch-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.55rem;
+      font-size: 0.75rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .pitch-table th,
+    .pitch-table td {
+      padding: 0.28rem 0.2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .pitch-table th:first-child,
+    .pitch-table td:first-child {
+      text-align: left;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .swatch {
+      width: 18px;
+      height: 6px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .chart-empty {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin: 0 0 0.6rem;
+    }
+
+    .side-stack {
+      display: grid;
+      gap: 1rem;
+    }
 
     section.panel {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 1rem 1rem 0.5rem;
-      margin-bottom: 1rem;
-    }
-    section.panel h2 {
-      margin: 0 0 0.15rem;
-      font-size: 1.15rem;
-    }
-    section.panel .subtitle {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      font-size: 0.9rem;
     }
 
     .group-title {
@@ -268,21 +484,15 @@
       color: var(--text);
     }
 
-    .placeholder {
-      opacity: 0.7;
+    @media (max-width: 1180px) {
+      .player-grid { grid-template-columns: 280px minmax(0, 1fr); }
+      .right-col { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+      #movement-panel { grid-column: 1 / -1; }
     }
-    .placeholder .ph-body {
-      border: 1px dashed var(--line);
-      border-radius: 8px;
-      min-height: 88px;
-      display: grid;
-      place-items: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 0.75rem;
-      background: rgba(0,0,0,0.15);
+    @media (max-width: 860px) {
+      .player-grid,
+      .right-col { grid-template-columns: 1fr; }
     }
-
     @media (max-width: 640px) {
       .metric-row {
         grid-template-columns: 1fr auto;
@@ -303,75 +513,99 @@
 <body>
   <div class="wrap">
     <header class="app-bar">
-      <div class="brand">DAM-<span>Savant</span></div>
+      <div class="brand">DAM-<span>Savant</span><small>College baseball player pages</small></div>
       <div class="controls">
         <div class="toggle" role="tablist" aria-label="Player type">
           <button type="button" id="tab-hitter" class="active" data-type="hitter">Hitter</button>
           <button type="button" id="tab-pitcher" data-type="pitcher">Pitcher</button>
         </div>
         <div class="search">
-          <input id="search" type="search" placeholder="Search name or team…" autocomplete="off" />
+          <input id="search" type="search" placeholder="Search Player Name or Team" autocomplete="off" />
           <div id="search-results" class="search-results"></div>
         </div>
       </div>
     </header>
 
+    <p class="note" id="data-note">Loading player data…</p>
     <div id="error" class="error" hidden></div>
 
-    <div id="player-header" class="player-header" hidden>
-      <h1 id="player-name">—</h1>
-      <div class="player-meta" id="player-meta"></div>
+    <div class="player-grid" id="player-grid" hidden>
+      <div class="left-col">
+        <aside class="identity" id="identity-card">
+          <div class="banner"><div class="banner-team" id="banner-team">—</div></div>
+          <div class="headshot-wrap" id="headshot-wrap"></div>
+          <div class="identity-body">
+            <h1 id="player-name">—</h1>
+            <div class="identity-line" id="player-line"></div>
+            <div class="bio-row" id="player-bio"></div>
+            <p class="hometown" id="player-hometown" hidden></p>
+            <a class="bio-link" id="bio-link" hidden target="_blank" rel="noopener noreferrer">School bio</a>
+          </div>
+        </aside>
+      </div>
+
+      <section class="panel" id="percentiles-panel">
+        <h2>2026 Percentile Rankings</h2>
+        <p class="subtitle" id="percentiles-subtitle">Demo data · among qualified players</p>
+        <div id="percentiles"></div>
+      </section>
+
+      <div class="right-col">
+        <section class="panel chart-panel" id="movement-panel" hidden>
+          <h2>2026 Movement Profile (Induced Break)</h2>
+          <p class="subtitle">Break relative to a pitch with no spin-induced movement</p>
+          <canvas id="movement-chart" width="640" height="560"></canvas>
+          <div id="movement-legend"></div>
+          <p class="chart-empty" id="movement-empty" hidden>No movement data for this pitcher.</p>
+        </section>
+        <section class="panel chart-panel" id="spray-panel" hidden>
+          <h2>2026 Hits Spray Chart</h2>
+          <p class="subtitle">Goss Stadium</p>
+          <div class="spray-stage">
+            <canvas id="spray-chart" width="640" height="620"></canvas>
+          </div>
+          <div class="hit-legend">
+            <span><i class="swatch" style="background:#f28c28"></i>Single</span>
+            <span><i class="swatch" style="background:#7b61d1"></i>Double</span>
+            <span><i class="swatch" style="background:#e0c341"></i>Triple</span>
+            <span><i class="swatch" style="background:#e05a8c"></i>Home Run</span>
+          </div>
+          <p class="chart-empty" id="spray-empty" hidden>No tracked hits for this hitter.</p>
+        </section>
+        <section class="panel chart-panel" id="xwoba-panel" hidden>
+          <h2>2026 Season xwOBA</h2>
+          <p class="subtitle">Starts after 5 PA · dashed line is league average</p>
+          <canvas id="xwoba-chart" width="640" height="280"></canvas>
+          <p class="chart-empty" id="xwoba-empty" hidden>Season xwOBA starts after 5 plate appearances.</p>
+        </section>
+      </div>
+
+      <section class="panel stats-panel" id="stats-panel">
+        <div id="stats-root"></div>
+      </section>
     </div>
-
-    <!-- FOCUS: Percentile Rankings -->
-    <section class="panel" id="percentiles-panel" hidden>
-      <h2>Percentile Rankings</h2>
-      <p class="subtitle" id="percentiles-subtitle">Demo data (TEST_DAT) · among qualified players</p>
-      <div id="percentiles"></div>
-    </section>
-
-    <!-- Future modules (placeholders) -->
-    <section class="panel placeholder" aria-label="Spray chart placeholder">
-      <h2>Spray Chart</h2>
-      <p class="subtitle">Coming soon</p>
-      <div class="ph-body">Spray chart module placeholder</div>
-    </section>
-    <section class="panel placeholder" aria-label="Pitch arsenal placeholder">
-      <h2>Pitch Arsenal</h2>
-      <p class="subtitle">Coming soon</p>
-      <div class="ph-body">Pitch arsenal module placeholder</div>
-    </section>
-    <section class="panel placeholder" aria-label="Game logs placeholder">
-      <h2>Game Logs</h2>
-      <p class="subtitle">Coming soon</p>
-      <div class="ph-body">Game logs module placeholder</div>
-    </section>
   </div>
 
+  <script src="charts.js"></script>
   <script>
-    /**
-     * DAM-Savant player page — percentile rankings focus.
-     * Extension points:
-     *   - loadData()            fetch JSON payloads
-     *   - selectPlayer()        switch active player
-     *   - renderPlayerHeader()  header block
-     *   - renderPercentiles()   Savant-style bars
-     *   - percentileColor()     shared blue→gray→red scale
-     */
+    const BATTING_COLS = ["G", "AB", "R", "H", "2B", "3B", "HR", "RBI", "BB", "SO", "SB", "AVG"];
+    const PITCHING_COLS = ["G", "GS", "W", "L", "SV", "IP", "H", "R", "ER", "BB", "SO", "ERA"];
 
     const state = {
       index: [],
       hitters: {},
       pitchers: {},
+      cards: [],
+      cardsById: {},
       type: "hitter",
       playerId: null,
+      source: "demo",
+      hasCards: false,
     };
 
-    /** Savant-like scale: blue (low) → light gray/white (50) → red (high). */
     function percentileColor(p) {
       if (p == null || Number.isNaN(p)) return "#6b7583";
       const t = Math.max(0, Math.min(100, Number(p))) / 100;
-      // piecewise lerp: 0→0.5 blue→white, 0.5→1 white→red
       let r, g, b;
       if (t <= 0.5) {
         const u = t / 0.5;
@@ -393,22 +627,75 @@
       el.innerHTML = html;
     }
 
+    function normalizeName(value) {
+      let text = String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+      if (text.includes(",")) {
+        const parts = text.split(",", 2);
+        text = `${parts[1] || ""} ${parts[0] || ""}`;
+      }
+      return text
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim()
+        .split(/\s+/)
+        .filter((part) => part && !["jr", "sr", "ii", "iii", "iv", "v"].includes(part))
+        .join(" ");
+    }
+
+    function percentileKey(team, name) {
+      return `${String(team || "").toUpperCase()}|${normalizeName(name)}`;
+    }
+
     async function fetchJson(path) {
       const res = await fetch(path);
       if (!res.ok) throw new Error(`${path} → HTTP ${res.status}`);
       return res.json();
     }
 
+    async function tryFetchJson(path) {
+      try {
+        return await fetchJson(path);
+      } catch (_err) {
+        return null;
+      }
+    }
+
+    async function loadPercentiles() {
+      const privateIndex = await tryFetchJson("data/private/players_index.json");
+      const privateHitters = await tryFetchJson("data/private/hitters_percentiles.json");
+      const privatePitchers = await tryFetchJson("data/private/pitchers_percentiles.json");
+      if (privateIndex && privateHitters && privatePitchers) {
+        return {
+          source: "private",
+          index: privateIndex,
+          hitters: privateHitters,
+          pitchers: privatePitchers,
+        };
+      }
+      const [index, hitters, pitchers] = await Promise.all([
+        fetchJson("data/players_index.json"),
+        fetchJson("data/hitters_percentiles.json"),
+        fetchJson("data/pitchers_percentiles.json"),
+      ]);
+      return { source: "demo", index, hitters, pitchers };
+    }
+
     async function loadData() {
       try {
-        const [index, hitters, pitchers] = await Promise.all([
-          fetchJson("data/players_index.json"),
-          fetchJson("data/hitters_percentiles.json"),
-          fetchJson("data/pitchers_percentiles.json"),
-        ]);
-        state.index = index;
-        state.hitters = Object.fromEntries(hitters.map((p) => [String(p.id), p]));
-        state.pitchers = Object.fromEntries(pitchers.map((p) => [String(p.id), p]));
+        const percentiles = await loadPercentiles();
+        state.index = percentiles.index;
+        state.hitters = Object.fromEntries(percentiles.hitters.map((p) => [String(p.id), p]));
+        state.pitchers = Object.fromEntries(percentiles.pitchers.map((p) => [String(p.id), p]));
+        state.hitterByKey = Object.fromEntries(percentiles.hitters.map((p) => [percentileKey(p.team, p.name), p]));
+        state.pitcherByKey = Object.fromEntries(percentiles.pitchers.map((p) => [percentileKey(p.team, p.name), p]));
+        state.percentileSource = percentiles.source;
+
+        const cards = await tryFetchJson("data/private/player_cards.json");
+        if (Array.isArray(cards) && cards.length) {
+          state.cards = cards;
+          state.cardsById = Object.fromEntries(cards.map((card) => [String(card.id), card]));
+          state.hasCards = true;
+        }
         return true;
       } catch (err) {
         const isFile = location.protocol === "file:";
@@ -416,8 +703,8 @@
           `<strong>Could not load player data.</strong><br/>` +
           (isFile
             ? `You opened this page via <code>file://</code>. Browsers block local JSON fetches. ` +
-              `From the project folder run <code>python -m http.server 8000</code> then open ` +
-              `<code>http://localhost:8000</code>.`
+              `From the project folder run <code>python -m http.server 8000 --bind 127.0.0.1</code> then open ` +
+              `<code>http://127.0.0.1:8000</code>.`
             : `Missing or unreadable JSON under <code>data/</code>. Run ` +
               `<code>python build_percentiles.py --test</code> first.`) +
           `<br/><span class="meta">${String(err.message || err)}</span>`
@@ -428,6 +715,29 @@
 
     function currentPool() {
       return state.type === "hitter" ? state.hitters : state.pitchers;
+    }
+
+    function cardMatchesType(card, type) {
+      if (!card) return false;
+      if (card.role === "two-way") return true;
+      return type === "pitcher" ? card.role === "pitcher" : card.role !== "pitcher";
+    }
+
+    function defaultCard(type) {
+      const preferredId = type === "pitcher" ? "TEN_VOL:brady frederick" : "TEN_VOL:blake grimmer";
+      const preferred = state.cardsById[preferredId];
+      if (preferred && cardMatchesType(preferred, type) && (state.percentileSource !== "private" || findPercentileMatch(preferred, type))) {
+        return preferred;
+      }
+      const ranked = state.cards
+        .filter((card) => cardMatchesType(card, type))
+        .slice()
+        .sort((a, b) => {
+          const aScore = (findPercentileMatch(a, type) ? 4 : 0) + (a.headshot_url ? 2 : 0) + ((type === "pitcher" ? a.pitching : a.batting) ? 1 : 0);
+          const bScore = (findPercentileMatch(b, type) ? 4 : 0) + (b.headshot_url ? 2 : 0) + ((type === "pitcher" ? b.pitching : b.batting) ? 1 : 0);
+          return bScore - aScore;
+        });
+      return ranked[0] || null;
     }
 
     function defaultTestDatPlayer(type) {
@@ -441,73 +751,262 @@
       return ranked[0] || null;
     }
 
-    function selectPlayer(id, type) {
+    function findPercentileMatch(card, type) {
+      if (!card) return null;
+      const lookup = type === "hitter" ? state.hitterByKey : state.pitcherByKey;
+      return (lookup && lookup[percentileKey(card.team, card.name)]) || null;
+    }
+
+    function setNote() {
+      const note = document.getElementById("data-note");
+      if (state.hasCards) {
+        note.textContent = state.percentileSource === "private"
+          ? "Local roster cards, percentiles, spray charts, season xwOBA, and pitcher movement."
+          : "Local roster cards with 2026 counting stats. TrackMan percentiles stay on the public demo until private percentile JSON is present.";
+      } else {
+        note.textContent = state.percentileSource === "private"
+          ? "Private percentile preview. Roster cards load when data/private/player_cards.json is present."
+          : "Public demo percentiles (TEST_DAT). Roster cards stay local and load only when private card JSON is available.";
+      }
+    }
+
+    function selectCard(id, type) {
+      const card = state.cardsById[String(id)];
+      if (!card) {
+        showError(`Player card ${id} not found.`);
+        return;
+      }
       if (type) state.type = type;
+      else if (!cardMatchesType(card, state.type)) {
+        state.type = card.role === "pitcher" ? "pitcher" : "hitter";
+      }
+      state.source = "card";
+      state.playerId = String(card.id);
+      syncTabs();
+      document.getElementById("error").hidden = true;
+      const percentilePlayer = findPercentileMatch(card, state.type);
+      renderCard(card, percentilePlayer);
+      if (percentilePlayer) renderPercentiles(percentilePlayer, true);
+      else renderMissingPercentiles(card);
+      loadPlayerCharts(percentilePlayer);
+    }
+
+    function selectDemoPlayer(id, type) {
+      if (type) state.type = type;
+      state.source = "demo";
       state.playerId = String(id);
-      document.querySelectorAll(".toggle button").forEach((btn) => {
-        btn.classList.toggle("active", btn.dataset.type === state.type);
-      });
+      syncTabs();
       const player = currentPool()[state.playerId];
       if (!player) {
         showError(`Player ${state.playerId} not found in ${state.type} data.`);
         return;
       }
       document.getElementById("error").hidden = true;
-      renderPlayerHeader(player);
-      renderPercentiles(player);
+      renderDemoIdentity(player);
+      renderPercentiles(player, false);
+      loadPlayerCharts(player);
+    }
+
+    function syncTabs() {
+      document.querySelectorAll(".toggle button").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.type === state.type);
+      });
     }
 
     function isQualified(player) {
       if (typeof player.qualified === "boolean") return player.qualified;
-      // Fallback if older JSON lacks the flag
       const n = state.type === "pitcher" ? player.bf : player.pa;
       return Number(n) >= 50;
     }
 
-    function renderPlayerHeader(player) {
-      const box = document.getElementById("player-header");
-      box.hidden = false;
-      document.getElementById("player-name").textContent = player.name || "Unknown";
-      const countLabel = player.type === "pitcher" || state.type === "pitcher" ? "BF" : "PA";
-      const countVal = player.bf != null ? player.bf : player.pa;
-      const qual = isQualified(player);
-      const badge = qual
-        ? `<span class="qual-badge ok">Qualified</span>`
-        : `<span class="qual-badge no">Not qualified</span>`;
-      document.getElementById("player-meta").innerHTML = [
-        badge,
-        meta("Team", player.team),
-        meta("Bats/Throws", player.handedness || "—"),
-        meta("Pos", player.position || "—"),
-        meta(countLabel, countVal != null ? countVal : "—"),
-      ].join("");
+    function initials(name) {
+      const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+      if (!parts.length) return "?";
+      return (parts[0][0] + (parts[parts.length - 1][0] || "")).toUpperCase();
     }
 
-    function meta(label, value) {
-      return `<span>${label}: <strong>${escapeHtml(String(value))}</strong></span>`;
+    function renderHeadshot(name, url) {
+      const wrap = document.getElementById("headshot-wrap");
+      wrap.innerHTML = "";
+      if (url) {
+        const img = document.createElement("img");
+        img.className = "headshot";
+        img.alt = name || "Player headshot";
+        img.referrerPolicy = "no-referrer";
+        img.src = url;
+        img.addEventListener("error", () => {
+          wrap.innerHTML = "";
+          wrap.appendChild(fallbackHeadshot(name));
+        });
+        wrap.appendChild(img);
+        return;
+      }
+      wrap.appendChild(fallbackHeadshot(name));
+    }
+
+    function fallbackHeadshot(name) {
+      const el = document.createElement("div");
+      el.className = "headshot-fallback";
+      el.textContent = initials(name);
+      return el;
+    }
+
+    function batsThrows(bats, throws) {
+      if (!bats && !throws) return "—";
+      return `${bats || "—"}/${throws || "—"}`;
+    }
+
+    function formatWeight(weight) {
+      if (weight == null || weight === "") return "—";
+      return `${weight} lbs`;
+    }
+
+    function formatHeight(height) {
+      if (height == null || height === "") return "—";
+      return String(height).replace(/''/g, '"').replace(/'/g, "'");
+    }
+
+    function dash(value) {
+      return value == null || value === "" ? "—" : value;
+    }
+
+    function renderCard(card, percentilePlayer) {
+      document.getElementById("player-grid").hidden = false;
+      document.getElementById("banner-team").textContent = card.college || card.team || "—";
+      renderHeadshot(card.name, card.headshot_url);
+      document.getElementById("player-name").textContent = card.name || "Unknown";
+
+      const jersey = card.jersey ? `#${card.jersey}` : "";
+      const pos = card.position || (card.role === "pitcher" ? "P" : "—");
+      document.getElementById("player-line").innerHTML =
+        `${escapeHtml([jersey, pos].filter(Boolean).join(" · "))} · <strong>${escapeHtml(card.college || card.team || "—")}</strong>`;
+
+      const countLabel = state.type === "pitcher" ? "BF" : "PA";
+      const countVal = percentilePlayer
+        ? (percentilePlayer.bf != null ? percentilePlayer.bf : percentilePlayer.pa)
+        : null;
+      const qualBadge = percentilePlayer
+        ? (isQualified(percentilePlayer)
+          ? `<span class="qual-badge ok">Qualified</span>`
+          : `<span class="qual-badge no">Not qualified</span>`)
+        : "";
+      document.getElementById("player-bio").innerHTML = [
+        qualBadge,
+        bioItem("Bats/Throws", batsThrows(card.bats, card.throws)),
+        bioItem("Height", formatHeight(card.height)),
+        bioItem("Weight", formatWeight(card.weight)),
+        bioItem("Class", dash(card.class)),
+        countVal != null ? bioItem(countLabel, countVal) : "",
+      ].join("");
+      const hometown = document.getElementById("player-hometown");
+      if (card.hometown) {
+        hometown.hidden = false;
+        hometown.textContent = card.hometown;
+      } else {
+        hometown.hidden = true;
+        hometown.textContent = "";
+      }
+
+      document.getElementById("stats-panel").hidden = false;
+      const statsRoot = document.getElementById("stats-root");
+      const blocks = [];
+      if (state.type !== "pitcher" || card.role === "two-way" || card.batting) {
+        if (card.batting || state.type === "hitter") {
+          blocks.push(statsTable("2026 Hitting", "School counting stats", BATTING_COLS, card.batting));
+        }
+      }
+      if (state.type === "pitcher" || card.role === "two-way" || card.pitching) {
+        if (card.pitching || state.type === "pitcher") {
+          blocks.push(statsTable("2026 Pitching", "School counting stats", PITCHING_COLS, card.pitching));
+        }
+      }
+      statsRoot.innerHTML = blocks.join("") || `<p class="stats-empty">No 2026 counting stats matched for this player.</p>`;
+
+      const bioLink = document.getElementById("bio-link");
+      if (card.bio_url) {
+        bioLink.hidden = false;
+        bioLink.href = card.bio_url;
+      } else {
+        bioLink.hidden = true;
+      }
+    }
+
+    function renderDemoIdentity(player) {
+      document.getElementById("player-grid").hidden = false;
+      document.getElementById("banner-team").textContent = player.team || "—";
+      renderHeadshot(player.name, null);
+      document.getElementById("player-name").textContent = player.name || "Unknown";
+      document.getElementById("player-line").innerHTML =
+        `${escapeHtml(player.position || "—")} · <strong>${escapeHtml(player.team || "—")}</strong>`;
+      const countLabel = state.type === "pitcher" ? "BF" : "PA";
+      const countVal = player.bf != null ? player.bf : player.pa;
+      const qual = isQualified(player);
+      document.getElementById("player-bio").innerHTML = [
+        qual ? `<span class="qual-badge ok">Qualified</span>` : `<span class="qual-badge no">Not qualified</span>`,
+        bioItem("Bats/Throws", player.handedness || "—"),
+        bioItem(countLabel, countVal != null ? countVal : "—"),
+      ].join("");
+      document.getElementById("player-hometown").hidden = true;
+      document.getElementById("stats-panel").hidden = true;
+      document.getElementById("bio-link").hidden = true;
+    }
+
+    function bioItem(label, value) {
+      return `<span>${escapeHtml(label)}: <strong>${escapeHtml(String(value))}</strong></span>`;
+    }
+
+    function statsTable(title, subtitle, columns, stats) {
+      if (!stats) {
+        return `<div class="stats-block"><h2>${escapeHtml(title)}</h2><p class="stats-empty">No matched counting stats.</p></div>`;
+      }
+      const heads = columns.map((col) => `<th>${escapeHtml(col)}</th>`).join("");
+      const cells = columns.map((col) => `<td>${escapeHtml(String(dash(stats[col])))}</td>`).join("");
+      return (
+        `<div class="stats-block">` +
+        `<h2>${escapeHtml(title)}</h2>` +
+        `<p class="subtitle">${escapeHtml(subtitle)}</p>` +
+        `<div class="table-scroll"><table class="stats-table"><thead><tr><th>Year</th>${heads}</tr></thead>` +
+        `<tbody><tr><td>2026</td>${cells}</tr></tbody></table></div></div>`
+      );
     }
 
     function escapeHtml(s) {
-      return s.replace(/[&<>"']/g, (c) => (
+      return String(s).replace(/[&<>"']/g, (c) => (
         { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
       ));
     }
 
-    function renderPercentiles(player) {
+    function renderMissingPercentiles(card) {
+      const panel = document.getElementById("percentiles-panel");
+      const root = document.getElementById("percentiles");
+      const sub = document.getElementById("percentiles-subtitle");
+      panel.hidden = false;
+      sub.className = "subtitle warn";
+      sub.textContent = state.percentileSource === "private"
+        ? "No TrackMan percentile row matched this roster player."
+        : "Roster preview is local. TrackMan percentile bars stay on the public TEST_DAT demo until private percentile JSON is present.";
+      root.innerHTML =
+        `<p class="subtitle">${escapeHtml(card.name)} · ${escapeHtml(card.college || card.team)}</p>`;
+    }
+
+    function renderPercentiles(player, fromCard) {
       const panel = document.getElementById("percentiles-panel");
       const root = document.getElementById("percentiles");
       const sub = document.getElementById("percentiles-subtitle");
       panel.hidden = false;
       root.innerHTML = "";
 
+      const sourceLabel = state.percentileSource === "private" ? "Private TrackMan" : "Demo data (TEST_DAT)";
       const qual = isQualified(player);
       if (qual) {
         sub.className = "subtitle";
-        sub.textContent = "Demo data (TEST_DAT) · percentiles among qualified players";
+        sub.textContent = `${sourceLabel} · percentiles among qualified players`;
       } else {
         sub.className = "subtitle warn";
-        sub.textContent =
-          "Demo data · not qualified (below min PA/BF) — raw values shown, percentiles N/A";
+        sub.textContent = `${sourceLabel} · not qualified (below min PA/BF) — raw values shown, percentiles N/A`;
+      }
+      if (fromCard) {
+        sub.textContent += " · matched by name and team";
       }
 
       const metrics = player.metrics || [];
@@ -530,13 +1029,11 @@
         title.className = "group-title";
         title.textContent = group;
         root.appendChild(title);
-
         for (const m of metrics.filter((x) => x.group === group)) {
           root.appendChild(metricRow(m));
         }
       }
 
-      // animate after layout
       requestAnimationFrame(() => {
         root.querySelectorAll(".metric-row").forEach((row) => {
           const p = row.dataset.percentile;
@@ -591,10 +1088,64 @@
       document.querySelectorAll(".toggle button").forEach((btn) => {
         btn.addEventListener("click", () => {
           const type = btn.dataset.type;
+          if (state.hasCards && state.source === "card") {
+            const current = state.cardsById[state.playerId];
+            if (current && cardMatchesType(current, type)) {
+              selectCard(current.id, type);
+              return;
+            }
+            const card = defaultCard(type);
+            if (card) selectCard(card.id, type);
+            return;
+          }
           const player = defaultTestDatPlayer(type);
-          if (player) selectPlayer(player.id, type);
+          if (player) selectDemoPlayer(player.id, type);
         });
       });
+    }
+
+    function searchHits(query) {
+      const q = query.toLowerCase();
+      const hits = [];
+      if (state.hasCards) {
+        const ranked = [];
+        for (const card of state.cards) {
+          const name = String(card.name || "").toLowerCase();
+          const team = `${card.team} ${card.college}`.toLowerCase();
+          if (!name.includes(q) && !team.includes(q)) continue;
+          const prefix = name.startsWith(q) || team.startsWith(q) ? 0 : 1;
+          const typeRank = cardMatchesType(card, state.type) ? 0 : 1;
+          ranked.push({ prefix, typeRank, card });
+        }
+        ranked.sort((a, b) => a.prefix - b.prefix || a.typeRank - b.typeRank || a.card.name.localeCompare(b.card.name));
+        for (const item of ranked.slice(0, 12)) {
+          hits.push({
+            kind: "card",
+            id: item.card.id,
+            name: item.card.name,
+            team: item.card.college || item.card.team,
+            type: item.card.role,
+            extra: item.card.position || "",
+          });
+        }
+      }
+      if (hits.length < 12) {
+        for (const player of state.index) {
+          const hay = `${player.name} ${player.team}`.toLowerCase();
+          if (!hay.includes(q)) continue;
+          if (state.hasCards && hits.some((hit) => normalizeName(hit.name) === normalizeName(player.name))) continue;
+          hits.push({
+            kind: "demo",
+            id: player.id,
+            name: player.name,
+            team: player.team,
+            type: player.type,
+            extra: player.qualified === false ? "not qualified" : "",
+          });
+          if (hits.length >= 12) break;
+        }
+      }
+      return hits;
     }
 
     function setupSearch() {
@@ -607,32 +1158,28 @@
       }
 
       input.addEventListener("input", () => {
-        const q = input.value.trim().toLowerCase();
+        const q = input.value.trim();
         if (q.length < 1) {
           close();
           return;
         }
-        const hits = state.index
-          .filter((p) =>
-            String(p.name).toLowerCase().includes(q) ||
-            String(p.team).toLowerCase().includes(q)
-          )
-          .slice(0, 12);
+        const hits = searchHits(q);
         box.innerHTML = "";
         if (!hits.length) {
           box.innerHTML = `<button type="button" disabled>No matches</button>`;
           box.classList.add("open");
           return;
         }
-        for (const p of hits) {
+        for (const hit of hits) {
           const b = document.createElement("button");
           b.type = "button";
-          const qualNote = p.qualified === false ? " · not qualified" : "";
-          b.innerHTML = `${escapeHtml(p.name)} <span class="meta">· ${escapeHtml(p.team)} · ${escapeHtml(p.type)}${qualNote}</span>`;
+          const extra = hit.extra ? ` · ${hit.extra}` : "";
+          b.innerHTML = `${escapeHtml(hit.name)} <span class="meta">· ${escapeHtml(hit.team)} · ${escapeHtml(hit.type)}${escapeHtml(extra)}</span>`;
           b.addEventListener("click", () => {
-            input.value = p.name;
+            input.value = hit.name;
             close();
-            selectPlayer(p.id, p.type);
+            if (hit.kind === "card") selectCard(hit.id, hit.type === "pitcher" ? "pitcher" : "hitter");
+            else selectDemoPlayer(hit.id, hit.type);
           });
           box.appendChild(b);
         }
@@ -644,13 +1191,82 @@
       });
     }
 
+    function applyQuery() {
+      const params = new URLSearchParams(location.search);
+      const player = params.get("player");
+      const type = params.get("type");
+      if (type === "hitter" || type === "pitcher") state.type = type;
+      if (player && state.cardsById[player]) {
+        selectCard(player, state.type);
+        return true;
+      }
+      if (player && currentPool()[player]) {
+        selectDemoPlayer(player, state.type);
+        return true;
+      }
+      return false;
+    }
+
+    function hideCharts() {
+      ["movement-panel", "spray-panel", "xwoba-panel"].forEach((id) => {
+        document.getElementById(id).hidden = true;
+      });
+    }
+
+    async function loadPlayerCharts(player) {
+      hideCharts();
+      if (!player || !player.id) return;
+      const role = state.type === "pitcher" ? "pitcher" : "hitter";
+      const chart = await tryFetchJson(`data/private/charts/${role}/${player.id}.json`);
+      if (!chart) return;
+      if (role === "pitcher") {
+        const averages = state.movementAverages || await tryFetchJson("data/private/charts/movement_averages.json");
+        state.movementAverages = averages;
+        const panel = document.getElementById("movement-panel");
+        const empty = document.getElementById("movement-empty");
+        panel.hidden = false;
+        const pitches = chart.pitches || [];
+        empty.hidden = pitches.length > 0;
+        document.getElementById("movement-chart").hidden = pitches.length === 0;
+        if (pitches.length) {
+          drawMovementChart(document.getElementById("movement-chart"), chart, averages);
+          renderMovementLegend(document.getElementById("movement-legend"), chart.summary || []);
+        } else {
+          document.getElementById("movement-legend").innerHTML = "";
+        }
+        return;
+      }
+
+      const sprayPanel = document.getElementById("spray-panel");
+      const xwobaPanel = document.getElementById("xwoba-panel");
+      sprayPanel.hidden = false;
+      xwobaPanel.hidden = false;
+      const hits = chart.spray || [];
+      document.getElementById("spray-empty").hidden = hits.length > 0;
+      drawSprayChart(document.getElementById("spray-chart"), hits);
+
+      const points = (chart.xwoba && chart.xwoba.points) || [];
+      document.getElementById("xwoba-empty").hidden = points.length > 0;
+      document.getElementById("xwoba-chart").hidden = points.length === 0;
+      if (points.length) drawXwobaChart(document.getElementById("xwoba-chart"), chart.xwoba);
+    }
+
     (async function init() {
       setupTabs();
       setupSearch();
       const ok = await loadData();
       if (!ok) return;
+      setNote();
+      if (applyQuery()) return;
+      if (state.hasCards) {
+        const card = defaultCard(state.type);
+        if (card) {
+          selectCard(card.id, state.type);
+          return;
+        }
+      }
       const player = defaultTestDatPlayer(state.type);
-      if (player) selectPlayer(player.id, state.type);
+      if (player) selectDemoPlayer(player.id, state.type);
       else showError("No players found in data JSON.");
     })();
   </script>

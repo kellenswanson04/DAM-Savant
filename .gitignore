@@ -16,6 +16,16 @@ data/*_enriched.parquet
 # Optional local dumps
 DamSavant-TestData_enriched.parquet
 
+# Scraper caches and private full-season roster/stats outputs
+cache/
+data/school_platforms.csv
+data/scrape_report.csv
+data/players_info.csv
+data/players_info.json
+data/stats_batting_2026.csv
+data/stats_pitching_2026.csv
+data/headshots/
+
 # Python
 __pycache__/
 .venv/
